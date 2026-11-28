@@ -1,14 +1,5 @@
 [
   {
-    "date": "Samedi 31 octobre 2026",
-    "timestamp": "2026-10-31T15:08:51.005651",
-    "theme": "Actualité décryptée",
-    "sujet": "Oracle + OpenAI lancent un bundle IA tout-en-un pour les PME : ce que ça ne résout pas",
-    "post_x": "Oracle + OpenAI proposent un bundle IA clé en main pour les PME. L'outil s'installe. La connaissance métier gouvernée, elle, ne vient pas avec. C'est là que tout commence, et que beaucoup s'arrêtent.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2116547928290738485",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-10-31-150759-weekend.png?v=150759"
-  },
-  {
     "date": "Dimanche 1 novembre 2026",
     "timestamp": "2026-11-01T09:25:11.304912",
     "theme": "Actualité décryptée",
@@ -315,5 +306,21 @@
     "post_x": "Chaque déploiement IA crée de nouveaux points d'entrée dans votre SI. Connecteurs, API, comptes de service. Qui les déclare ? Qui les journalise ? Si la réponse est floue, le périmètre de sécurité ne couvre plus ce que vous croyez.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2125834139148456133",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-26-060845.png?v=060846"
+  },
+  {
+    "date": "Samedi 28 novembre 2026",
+    "timestamp": "2026-11-28T17:26:06.200705",
+    "theme": "Agents et automatisation",
+    "format": "Regard de fond",
+    "sujet": "Agents IA et données personnelles : ce que la doctrine CNIL de juillet 2026 change concrètement pour les PME qui automatisent",
+    "angle": "Regard de fond. La CNIL a publié le 20 juillet 2026 une doctrine spécifique sur les agents IA capables d'agir sur leur environnement. Ce texte crée une rupture discrète mais réelle pour toute PME ou ETI qui a déployé, ou envisage de déployer, un agent connecté à des outils internes (RH, service client, achats). La question n'est plus seulement celle du traitement de données dans un LLM, mais celle des actions déclenchées par l'agent au nom de l'organisation. Qui répond des conséquences d'une action automatisée sur un dossier salarié, une commande fournisseur ou un dossier client ? L'angle traite de la décision de gouvernance que cette doctrine impose : identifier les agents en production qui touchent des données personnelles, désigner un responsable pour chaque enchaînement d'actions, et documenter les points de validation humaine avant que la CNIL ne conduise ses contrôles 2026. Exemple hypothétique d'une ETI de services qui a déployé un agent de qualification de leads connecté à son CRM, sans avoir identifié que chaque action de mise à jour de fiche constitue un traitement de données personnelles soumis à base légale.",
+    "question_metier": "Pour chaque agent IA en production dans votre organisation qui déclenche des actions sur des données personnelles, qui est désigné comme responsable du traitement, et quels points de validation humaine sont documentés avant que la CNIL ne vous demande de le justifier ?",
+    "sources": [
+      "https://www.rgpdkit.fr/blog/agents-ia-regles-cnil-rgpd-2026"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "La CNIL a posé sa doctrine sur les agents IA en juillet 2026. Ce n'est plus le LLM qui pose question. C'est l'action déclenchée en son nom. Chaque mise à jour de fiche CRM, chaque décision RH automatisée : un traitement. Avec un responsable à nommer.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2126729328373137495",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-28-172513-weekend.png?v=172514"
   }
 ]
