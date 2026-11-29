@@ -1,15 +1,6 @@
 [
   {
     "date": "Dimanche 1 novembre 2026",
-    "timestamp": "2026-11-01T09:25:11.304912",
-    "theme": "Actualité décryptée",
-    "sujet": "Mistral Large 4 open-source : ce que ça change vraiment pour une PME ou une ETI",
-    "post_x": "Mistral publie les poids de Large 4. Déployable sur vos serveurs. Gratuit. Européen. C'est une avancée réelle. Mais un modèle souverain ne remplace pas une connaissance métier structurée. L'IA sera sur vos machines. Sur quoi va-t-elle s'appuyer ?",
-    "tweet_url": "",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-01-092406-weekend.png?v=092407"
-  },
-  {
-    "date": "Dimanche 1 novembre 2026",
     "timestamp": "2026-11-01T15:52:11.880718",
     "theme": "Actualité décryptée",
     "sujet": "Cegid + Silae fusionnent leurs offres IA : ce que ça ne règle pas pour une PME",
@@ -322,5 +313,21 @@
     "post_x": "La CNIL a posé sa doctrine sur les agents IA en juillet 2026. Ce n'est plus le LLM qui pose question. C'est l'action déclenchée en son nom. Chaque mise à jour de fiche CRM, chaque décision RH automatisée : un traitement. Avec un responsable à nommer.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2126729328373137495",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-28-172513-weekend.png?v=172514"
+  },
+  {
+    "date": "Dimanche 29 novembre 2026",
+    "timestamp": "2026-11-29T17:29:58.945369",
+    "theme": "Données et connaissance",
+    "format": "Regard de fond",
+    "sujet": "Quand les taux d'adoption de l'IA varient de 18 % à 58 % selon l'étude : ce que cette dispersion révèle sur la qualité de la connaissance interne que les PME ont de leurs propres usages",
+    "angle": "Regard de fond. Les études récentes sur l'adoption de l'IA en PME donnent des résultats très écartés : 18 % selon l'INSEE (juillet 2026), 26 % selon France Num, 58 % selon le baromètre Bpifrance Le Lab et Rexecode (mai 2026). Ces écarts s'expliquent par des périmètres et des définitions différents, mais ils posent une question plus profonde pour un dirigeant : si les chercheurs ne s'accordent pas sur ce que constitue un usage IA, comment une PME peut-elle, elle-même, savoir ce qu'elle utilise réellement en production ? L'angle traite d'une difficulté concrète de gouvernance de la connaissance interne : sans inventaire des outils IA effectivement déployés par les équipes métier, un DG ou un DSI ne peut pas mesurer une dépendance, évaluer un risque réglementaire ni construire une baseline de retour sur investissement. Exemple hypothétique d'une ETI de services dont le DSI découvre, en tentant de répondre à un questionnaire d'audit, que quatre usages IA en production ont été installés par des équipes métier sans aucune déclaration centrale.",
+    "question_metier": "Votre organisation est-elle en mesure de lister aujourd'hui, avec précision, tous les outils IA utilisés en production par ses équipes, et qui est responsable de tenir cet inventaire à jour ?",
+    "sources": [
+      "https://lelab.bpifrance.fr/les-entreprises-francaises-et-l-ia-l-aube-d-une-revolution/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "18 %, 26 %, 58 % : trois études, trois taux d'adoption de l'IA en PME. L'écart dit quelque chose d'utile. Si des chercheurs ne s'accordent pas sur ce qu'est un usage IA, votre DSI, lui, peut-il lister ce qui tourne en production ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2127092693461520554",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-29-172906-weekend.png?v=172906"
   }
 ]
