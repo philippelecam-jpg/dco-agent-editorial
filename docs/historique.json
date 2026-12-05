@@ -1,14 +1,5 @@
 [
   {
-    "date": "Dimanche 1 novembre 2026",
-    "timestamp": "2026-11-01T15:52:11.880718",
-    "theme": "Actualité décryptée",
-    "sujet": "Cegid + Silae fusionnent leurs offres IA : ce que ça ne règle pas pour une PME",
-    "post_x": "Cegid + Silae créent un géant français de la gestion cloud IA. Compta, paie, RH réunis. L'outil progresse. Mais si votre donnée est mal structurée en amont, l'IA embarquée ne va pas l'arranger. Elle va l'accélérer.",
-    "tweet_url": "",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-01-155119-weekend.png?v=155119"
-  },
-  {
     "date": "Lundi 2 novembre 2026",
     "timestamp": "2026-11-02T06:08:41.308448",
     "theme": "L'Entreprise OS",
@@ -329,5 +320,21 @@
     "post_x": "18 %, 26 %, 58 % : trois études, trois taux d'adoption de l'IA en PME. L'écart dit quelque chose d'utile. Si des chercheurs ne s'accordent pas sur ce qu'est un usage IA, votre DSI, lui, peut-il lister ce qui tourne en production ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2127092693461520554",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-29-172906-weekend.png?v=172906"
+  },
+  {
+    "date": "Samedi 5 décembre 2026",
+    "timestamp": "2026-12-05T17:50:16.908229",
+    "theme": "Gouvernance et sécurité",
+    "format": "Actualité décryptée",
+    "sujet": "L'ANSSI publie son avis sur les avancées de l'IA et leur impact sur la cryptographie : ce que cela change concrètement pour une PME ou ETI qui confie des données sensibles à un service IA externe",
+    "angle": "Regard de fond avec actualité décryptée. L'ANSSI vient de publier (source datée de 1 day ago) un avis sur les avancées permises par l'IA et leur impact sur la cryptographie. Ce texte traite d'un sujet que peu de dirigeants de PME ont sur leur radar : les modèles d'IA peuvent affaiblir certaines garanties cryptographiques sur lesquelles repose la confidentialité des échanges avec un fournisseur externe. Le point de décision n'est pas technique. Il est organisationnel : lorsqu'une PME ou ETI envoie des données contractuelles, financières ou RH à un service IA externe, sur quelle base a-t-elle évalué que la transmission et le stockage sont suffisamment protégés ? Qui dans l'organisation est en charge de revoir cette évaluation lorsqu'un avis de l'ANSSI signale une évolution du risque ? L'angle traite de la décision de gouvernance que cela impose : désigner un responsable de la veille réglementaire et technique sur les fournisseurs IA, et définir le seuil de criticité des données qui déclenchent une réévaluation. Exemple hypothétique d'une ETI industrielle dont le DSI apprend l'existence de cet avis ANSSI six semaines après sa publication, sans avoir de processus de mise à jour de la liste des fournisseurs concernés.",
+    "question_metier": "Lorsqu'un avis de l'ANSSI ou une recommandation réglementaire signale une évolution du risque lié à un service IA externe, qui dans votre organisation est chargé d'en évaluer l'impact sur vos fournisseurs en production, et dans quel délai ?",
+    "sources": [
+      "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "L'ANSSI vient de publier un avis sur l'IA et la cryptographie. La vraie question pour une PME : qui, chez vous, est chargé de revoir vos fournisseurs IA quand le niveau de risque change ? Et dans quel délai ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2129272135160041670",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-05-174915-weekend.png?v=174915"
   }
 ]
