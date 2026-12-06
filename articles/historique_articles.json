@@ -1,14 +1,6 @@
 [
   {
     "date": "Mardi 25 août 2026",
-    "timestamp": "2026-08-25T15:12:46.579499",
-    "theme": "Formation et culture IA",
-    "titre": "Pourquoi la formation IA ne change rien dans la plupart des entreprises",
-    "dossier": "articles/drafts/2026-08-25-pourquoi-la-formation-ia-ne-change-rien-dans-la-plupart-des-",
-    "pr_site": "https://github.com/Decisions-Co/DecisionsandCo.com/pull/4"
-  },
-  {
-    "date": "Mardi 25 août 2026",
     "timestamp": "2026-08-25T16:08:10.094821",
     "theme": "L'Entreprise OS",
     "titre": "Votre entreprise a un OS. Vous ne le savez pas encore",
@@ -175,6 +167,19 @@
     "theme": "Fournisseurs et résilience",
     "titre": "Ce que vous avez confié à un tiers sans le savoir",
     "dossier": "articles/drafts/2026-11-25-ce-que-vous-avez-confie-a-un-tiers-sans-le-savoir",
+    "pr_site": null
+  },
+  {
+    "date": "Dimanche 6 décembre 2026",
+    "sujet": "Qui décide de remettre en service une automatisation après un incident et sur quelles preuves ?",
+    "angle": "Examiner les critères de décision et une mise en situation : Qui décide de remettre en service une automatisation après un incident et sur quelles preuves ?",
+    "question_metier": "Qui décide de remettre en service une automatisation après un incident et sur quelles preuves ?",
+    "sources": [],
+    "statut": "brouillon enregistré",
+    "timestamp": "2026-12-06T20:52:26.318109",
+    "theme": "Gouvernance et sécurité",
+    "titre": "Remettre une automatisation en service : qui décide, sur quoi",
+    "dossier": "articles/drafts/2026-12-06-remettre-une-automatisation-en-service-qui-decide-sur-quoi",
     "pr_site": null
   }
 ]
