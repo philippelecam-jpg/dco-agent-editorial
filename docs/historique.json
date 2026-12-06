@@ -1,14 +1,5 @@
 [
   {
-    "date": "Mardi 3 novembre 2026",
-    "timestamp": "2026-11-03T06:09:16.842904",
-    "theme": "Terrain et missions clients",
-    "sujet": "Terrain : quand l'IA arrive dans une organisation sans mémoire",
-    "post_x": "On nous a appelés pour déployer un agent IA sur la relation client. En deux jours, on a compris que le vrai problème était ailleurs : personne ne savait où était la connaissance.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2117499033111367927",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-03-060802.png?v=060802"
-  },
-  {
     "date": "Mercredi 4 novembre 2026",
     "timestamp": "2026-11-04T06:08:49.387779",
     "theme": "Méthode Cartographier → Éliciter → Codifier",
@@ -343,5 +334,19 @@
     "post_x": "53 % des dirigeants de PME/ETI n'ont pas de règle sur l'IA en accès libre. Pendant ce temps, les pratiques individuelles s'installent. Ce n'est pas un oubli. C'est une décision différée qui coûte.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2129632877251870776",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-06-174253-weekend.png?v=174253"
+  },
+  {
+    "date": "Dimanche 6 décembre 2026",
+    "timestamp": "2026-12-06T20:54:43.300449",
+    "theme": "Données et connaissance",
+    "format": "Regard de fond",
+    "sujet": "Quand un assistant interne restitue un tarif périmé : qui valide la fraîcheur des sources avant que le document parte chez le client ?",
+    "angle": "Regard de fond. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Dans de nombreuses PME, un assistant interne connecté à une base documentaire répond à une question tarifaire en piochant dans le dernier document indexé, qui peut dater de plusieurs mois. Le problème n'est pas l'assistant. Il est organisationnel : personne n'a défini de règle de fraîcheur pour les sources autorisées, ni désigné un responsable de leur mise à jour. L'angle traite de la décision de gouvernance des données que cela impose, distincte des sujets déjà traités sur les devis (angle commercial) et l'inventaire des outils (angle DSI) : il s'agit ici de la décision du responsable de la connaissance métier, qui doit fixer une date de péremption pour chaque type de document alimentant l'assistant, définir qui déclenche la mise à jour et comment l'assistant signale qu'une source n'a pas été revue depuis une période définie. Exemple hypothétique d'une ETI de distribution dont l'assistant interne restitue pendant trois mois des conditions tarifaires fournisseurs remplacées, sans qu'aucune alerte n'ait été déclenchée ni aucune révision planifiée.",
+    "question_metier": "Pour chaque type de document qui alimente votre assistant interne, qui est responsable de définir une date de péremption, de déclencher la mise à jour et de s'assurer que l'assistant ne restitue pas une information dont la fraîcheur n'a pas été vérifiée ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Un assistant interne ne sait pas qu'un tarif a changé. Il restitue ce qu'on lui a indexé. La question n'est pas technique. Elle est organisationnelle : qui fixe la date de péremption de chaque source, et qui déclenche la mise à jour ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2129680942159601813",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-06-205353-weekend.png?v=205354"
   }
 ]
