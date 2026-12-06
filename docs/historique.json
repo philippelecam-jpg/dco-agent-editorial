@@ -1,14 +1,5 @@
 [
   {
-    "date": "Lundi 2 novembre 2026",
-    "timestamp": "2026-11-02T06:08:41.308448",
-    "theme": "L'Entreprise OS",
-    "sujet": "L'Entreprise OS : le nouveau système d'exploitation de votre organisation",
-    "post_x": "L'Entreprise OS, ce n'est pas un outil de plus. C'est l'infrastructure qui permet à l'IA de faire quelque chose d'utile. Sans elle, vous n'accélérez pas. Vous amplifiez le désordre.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2117136620529004620",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-02-060757.png?v=060757"
-  },
-  {
     "date": "Mardi 3 novembre 2026",
     "timestamp": "2026-11-03T06:09:16.842904",
     "theme": "Terrain et missions clients",
@@ -336,5 +327,21 @@
     "post_x": "L'ANSSI vient de publier un avis sur l'IA et la cryptographie. La vraie question pour une PME : qui, chez vous, est chargé de revoir vos fournisseurs IA quand le niveau de risque change ? Et dans quel délai ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2129272135160041670",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-05-174915-weekend.png?v=174915"
+  },
+  {
+    "date": "Dimanche 6 décembre 2026",
+    "timestamp": "2026-12-06T17:43:44.673611",
+    "theme": "Management et formation",
+    "format": "Regard de fond",
+    "sujet": "53 % des dirigeants n'ont pas pris position sur l'usage de l'IA en accès libre par leurs équipes : ce que cette absence de règle collective coûte réellement",
+    "angle": "Regard de fond. Le rapport Bpifrance Le Lab (janvier 2026) indique que 53 % des dirigeants de PME et ETI n'ont pas pris position sur l'utilisation des outils IA en accès libre par leurs collaborateurs. Ce chiffre n'est pas un problème de communication ou de priorité : il signale une absence de règle collective là où des pratiques individuelles se sont déjà installées. L'angle traite de la décision que ce vide impose au manager : à quel moment une organisation doit-elle passer des bonnes pratiques individuelles à une règle commune, qui la pose, et comment elle est transmise sans transformer une formation en injonction sans suite. Exemple hypothétique d'une ETI de services dont trois équipes utilisent des outils IA différents pour préparer des synthèses client, sans cadre partagé sur ce qui peut être soumis à un outil externe et ce qui ne le peut pas.",
+    "question_metier": "À quel moment votre organisation doit-elle remplacer les bonnes pratiques individuelles sur l'usage de l'IA par une règle collective explicite, et qui est légitime pour la poser et la faire respecter sans que cela reste lettre morte ?",
+    "sources": [
+      "https://lelab.bpifrance.fr/storage/sites/31/2026/01/Rapport-IA-PME-ETI-Francaises.pdf"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "53 % des dirigeants de PME/ETI n'ont pas de règle sur l'IA en accès libre. Pendant ce temps, les pratiques individuelles s'installent. Ce n'est pas un oubli. C'est une décision différée qui coûte.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2129632877251870776",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-06-174253-weekend.png?v=174253"
   }
 ]
