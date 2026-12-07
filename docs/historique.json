@@ -1,14 +1,5 @@
 [
   {
-    "date": "Mercredi 4 novembre 2026",
-    "timestamp": "2026-11-04T06:08:49.387779",
-    "theme": "Méthode Cartographier → Éliciter → Codifier",
-    "sujet": "Cartographier : la première étape que personne ne veut faire",
-    "post_x": "Cartographier, c'est inconfortable. On préfère agir. Mais déployer de l'IA sans savoir ce qui existe déjà, c'est construire sur du sable. La carte précède le chantier.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2117861433899712729",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-04-060806.png?v=060806"
-  },
-  {
     "date": "Jeudi 5 novembre 2026",
     "timestamp": "2026-11-05T06:08:51.705405",
     "theme": "Gouvernance et réglementation IA",
@@ -348,5 +339,20 @@
     "post_x": "Un assistant interne ne sait pas qu'un tarif a changé. Il restitue ce qu'on lui a indexé. La question n'est pas technique. Elle est organisationnelle : qui fixe la date de péremption de chaque source, et qui déclenche la mise à jour ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2129680942159601813",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-06-205353-weekend.png?v=205354"
+  },
+  {
+    "date": "Lundi 7 décembre 2026",
+    "timestamp": "2026-12-07T06:09:25.656590",
+    "theme": "ROI et déploiement",
+    "sujet": "75 % des fonctions finance intègrent l'IA mais 29 % seulement analysent les cas qui échouent : ce que ce chiffre révèle sur la qualité du suivi des pilotes",
+    "angle": "L'étude KPMG publiée le 25 septembre 2026 indique que 75 % des organisations intègrent désormais l'IA dans la production de l'information financière, contre 30 % en 2024. Mais seulement 29 % analysent formellement les cas d'usage qui ne produisent pas les résultats attendus. Ce chiffre n'est pas un problème de communication. Il révèle une lacune de méthode en aval du déploiement : sans analyse structurée des exceptions et des échecs, un DAF ne peut pas distinguer un automatisme qui fonctionne d'un automatisme qui fonctionne sauf dans les cas qui comptent. L'angle traite de la décision de suivi que cela impose : définir, avant de passer à l'échelle, un seuil de qualité mesurable et un processus d'analyse des cas hors norme, distincts des indicateurs de volume ou de satisfaction déclarative. Exemple hypothétique d'un DAF d'ETI qui généralise un automatisme de rapprochement bancaire sans avoir défini ce qui constitue un cas en échec ni qui le traite.",
+    "question_metier": "Dans votre organisation, qui est responsable d'analyser les cas où un automatisme IA ne produit pas le résultat attendu, et sur quelle base cette analyse conditionne-t-elle la décision de généraliser ou d'arrêter le déploiement ?",
+    "sources": [
+      "https://kpmg.com/fr/fr/media/press-releases/2026/09/ia-fonction-finance-etude-2026.html"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "75 % des fonctions finance utilisent l'IA. 29 % analysent les cas qui échouent. Ce n'est pas un problème de communication. C'est un angle mort de méthode.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2129820383985741981",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-07-060840.png?v=060841"
   }
 ]
