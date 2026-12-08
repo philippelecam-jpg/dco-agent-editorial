@@ -1,14 +1,5 @@
 [
   {
-    "date": "Jeudi 5 novembre 2026",
-    "timestamp": "2026-11-05T06:08:51.705405",
-    "theme": "Gouvernance et réglementation IA",
-    "sujet": "Gouvernance IA : ce que les PME doivent faire concrètement, pas ce qu'elles craignent",
-    "post_x": "Une charte IA, ce n'est pas un document RH de plus. C'est la première brique de votre gouvernance. Sans elle, chaque agent IA déployé dans votre entreprise opère dans le vide.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2118223787988529631",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-05-060758.png?v=060758"
-  },
-  {
     "date": "Samedi 7 novembre 2026",
     "timestamp": "2026-11-07T09:24:58.535140",
     "theme": "Actualité décryptée",
@@ -354,5 +345,18 @@
     "post_x": "75 % des fonctions finance utilisent l'IA. 29 % analysent les cas qui échouent. Ce n'est pas un problème de communication. C'est un angle mort de méthode.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2129820383985741981",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-07-060840.png?v=060841"
+  },
+  {
+    "date": "Mardi 8 décembre 2026",
+    "timestamp": "2026-12-08T06:09:29.299459",
+    "theme": "Usages métier",
+    "sujet": "Contrôle qualité assisté par IA : quels contrôles réservent au technicien la décision sur une anomalie de production ?",
+    "angle": "Terrain et missions clients. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Dans une PME industrielle, un outil d'inspection visuelle assistée par IA signale des anomalies sur une ligne de production. Le problème surgit rapidement : l'assistant classe certaines pièces comme conformes sur la base de critères visuels, alors que le technicien, qui connaît le contexte (lot de matière première récent, réglage machine du matin, historique du client), aurait tranché différemment. La décision concrète à prendre n'est pas de savoir si l'IA peut détecter des anomalies, mais de définir quels types de contrôles peuvent aboutir à une décision automatique de conformité ou de rejet, et lesquels doivent systématiquement passer par le technicien. Qui dans l'organisation définit cette frontière, comment elle est codifiée dans le paramétrage de l'outil, et comment on détecte qu'elle a été franchie sans que personne ne s'en aperçoive ? Exemple hypothétique d'une PME de sous-traitance mécanique dont l'assistant IA valide automatiquement 85 % des pièces, sans que le responsable qualité ait formellement défini les catégories d'anomalies qui exigent une décision humaine.",
+    "question_metier": "Dans votre organisation, qui est responsable de définir quels contrôles qualité l'IA peut conclure seule et lesquels exigent une décision du technicien, et comment cette frontière est-elle codifiée et vérifiée en production ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Un outil IA valide 85 % des pièces automatiquement. Personne n'a défini quelles anomalies exigent une décision humaine. Ce n'est pas un problème d'IA. C'est un problème de gouvernance.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2130182785168290263",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-08-060843.png?v=060844"
   }
 ]
