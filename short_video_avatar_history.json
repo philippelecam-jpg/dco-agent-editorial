@@ -24,7 +24,8 @@
     "https://www.actuia.com/actualite/la-justice-coreenne-plaide-pour-une-amende-contre-les-faux-arrets-de-lia/",
     "https://www.clubic.com/actualite-640150-panne-massive-impots-assurance-maladie-plusieurs-sites-officiels-inaccessibles-ce-jeudi.html",
     "https://www.blogdumoderateur.com/gemini-conserver-discussions-plus-longtemps/",
-    "https://www.01net.com/actualites/1000-creneaux-24h-pourquoi-voitures-electriques-chinoises-tournent-rond-dans-parkings-nuit.html"
+    "https://www.01net.com/actualites/1000-creneaux-24h-pourquoi-voitures-electriques-chinoises-tournent-rond-dans-parkings-nuit.html",
+    "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/"
   ],
   "scripts": [
     {
@@ -192,6 +193,20 @@
         "id": "bureau",
         "image": "assets/rachel/bureau.png",
         "family": "outils",
+        "fallback": false
+      }
+    },
+    {
+      "date": "2026-12-08T18:04:09.022671",
+      "source": "actualite",
+      "titre": "IA bon marché : qui paie vraiment la note ?",
+      "video_id": "uyxNR6qdcbQ",
+      "accroche": "Sur Freelancer.com, les lettres de motivation ont disparu du tri.",
+      "conclusion": "Moins cher pour tous, moins utile pour tous.",
+      "rachel_look": {
+        "id": "formation",
+        "image": "assets/rachel/formation.png",
+        "family": "organisation",
         "fallback": false
       }
     }
