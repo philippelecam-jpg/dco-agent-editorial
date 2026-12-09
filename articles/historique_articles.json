@@ -1,14 +1,6 @@
 [
   {
     "date": "Mardi 25 août 2026",
-    "timestamp": "2026-08-25T16:08:10.094821",
-    "theme": "L'Entreprise OS",
-    "titre": "Votre entreprise a un OS. Vous ne le savez pas encore",
-    "dossier": "articles/drafts/2026-08-25-votre-entreprise-a-un-os-vous-ne-le-savez-pas-encore",
-    "pr_site": "https://github.com/Decisions-Co/DecisionsandCo.com/pull/5"
-  },
-  {
-    "date": "Mardi 25 août 2026",
     "timestamp": "2026-08-25T17:15:25.028613",
     "theme": "Gouvernance et réglementation IA",
     "titre": "Charte IA interne : ce que votre entreprise doit décider avant de déployer",
@@ -180,6 +172,19 @@
     "theme": "Gouvernance et sécurité",
     "titre": "Remettre une automatisation en service : qui décide, sur quoi",
     "dossier": "articles/drafts/2026-12-06-remettre-une-automatisation-en-service-qui-decide-sur-quoi",
+    "pr_site": null
+  },
+  {
+    "date": "Mercredi 9 décembre 2026",
+    "sujet": "Achats assistés par IA dans une PME : quelles règles implicites formaliser avant de connecter un outil à vos fournisseurs",
+    "angle": "Terrain et missions clients. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Dans de nombreuses PME, le processus achats repose sur des règles non écrites : un fournisseur habituel, un seuil de validation informel, une exception accordée une fois et jamais annulée. Quand un outil IA est connecté aux bons de commande ou aux catalogues fournisseurs, ces règles implicites deviennent un risque opérationnel direct. L'angle traite de la décision concrète que cela impose au responsable achats : avant tout déploiement, identifier les règles réelles appliquées en production (seuils, fournisseurs exclus, engagements pluriannuels, règles de cumul sur un mois), les confronter à la politique formelle, et décider lesquelles doivent être codifiées dans le paramétrage de l'outil. Distinctement des angles déjà traités sur la validation humaine et l'élicitation pour agents, cet angle est centré sur la mission de cartographie des règles achats existantes, posée comme préalable à tout usage IA dans cette fonction. Exemple hypothétique d'une PME de services techniques dont le responsable achats découvre, lors de la préparation du paramétrage, que trois acheteurs appliquent des seuils de validation différents pour le même type de commande, sans que personne n'ait jamais formalisé la règle commune.",
+    "question_metier": "Quelles règles achats votre organisation applique-t-elle réellement aujourd'hui, et qui est responsable de les rendre explicites et de décider lesquelles doivent être codifiées avant de connecter un outil IA à vos processus fournisseurs ?",
+    "sources": [],
+    "statut": "brouillon enregistré",
+    "timestamp": "2026-12-09T06:16:41.153410",
+    "theme": "Usages métier",
+    "titre": "Achats et IA : cartographiez vos règles implicites avant de connecter quoi que ce soit",
+    "dossier": "articles/drafts/2026-12-09-achats-et-ia-cartographiez-vos-regles-implicites-avant-de",
     "pr_site": null
   }
 ]
