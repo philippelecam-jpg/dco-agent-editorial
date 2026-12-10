@@ -1,14 +1,5 @@
 [
   {
-    "date": "Samedi 7 novembre 2026",
-    "timestamp": "2026-11-07T15:30:52.401105",
-    "theme": "Regard de fond",
-    "sujet": "Enquête Banque de France : 64 % des PME utilisent l'IA générative, ce que ce chiffre ne dit pas",
-    "post_x": "64 % des PME de 20 à 49 salariés utilisent l'IA générative. C'est beaucoup. Mais utiliser un outil et être prêt à l'accueillir, ce sont deux choses différentes. Le chiffre mesure la diffusion. Il ne mesure pas la structuration.",
-    "tweet_url": "",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-07-152951-weekend.png?v=152951"
-  },
-  {
     "date": "Dimanche 8 novembre 2026",
     "timestamp": "2026-11-08T09:25:05.854378",
     "theme": "Actualité décryptée",
@@ -362,5 +353,20 @@
     "post_x": "Un assistant de maintenance prédictive signale une anomalie. Le technicien acquitte l'alerte. Personne ne trace la décision. En cas d'incident, qui répond ? La question n'est pas technique. Elle est organisationnelle.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2130545171389690191",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-09-060843.png?v=060844"
+  },
+  {
+    "date": "Jeudi 10 décembre 2026",
+    "timestamp": "2026-12-10T06:09:42.559049",
+    "theme": "Fournisseurs et résilience",
+    "sujet": "Vague de ransomwares ciblant les agents IA en PME : ce que le rapport ANSSI 2026 impose de vérifier sur vos fournisseurs IA en production",
+    "angle": "Actualité décryptée. Selon le Panorama de la cybermenace 2025 publié par l'ANSSI le 11 mars 2026, les TPE, PME et ETI représentent 48 % des victimes de rançongiciels identifiées en 2025, contre 37 % en 2024. Une source de veille datée de ce jour signale une vague de ransomwares spécifiquement liés aux agents IA. Ce contexte crée une décision concrète pour un DG ou un DSI de PME : lorsqu'un fournisseur IA en production est touché ou contraint de suspendre son service à la suite d'un incident de sécurité, quelles fonctions métier s'arrêtent, lesquelles basculent en mode dégradé, et qui dans l'organisation est responsable de détecter ce changement et d'activer une procédure de continuité ? L'angle traite de la décision de cartographie préalable des fournisseurs IA exposés, distincte des sujets de réversibilité et de continuité déjà traités : il s'agit ici d'évaluer, avant un incident, si le fournisseur dispose lui-même d'un niveau de protection compatible avec la criticité de la fonction qu'il assure pour vous. Exemple hypothétique d'une ETI industrielle dont le fournisseur d'assistant de maintenance prédictive subit un ransomware et suspend l'accès à l'API pendant cinq jours, sans que l'ETI ait jamais demandé ni reçu d'information sur le niveau de sécurité du fournisseur.",
+    "question_metier": "Pour chaque fournisseur IA en production dans votre organisation, avez-vous évalué son niveau de protection contre les cyberattaques, et qui est responsable d'activer une procédure de continuité si ce fournisseur est contraint de suspendre son service à la suite d'un incident de sécurité ?",
+    "sources": [
+      "https://www.agence-ia.com/blog/cybersecurite-ia-2026-le-grand-tournant-des-pme-apres-la-vague-de-ransomwares-dagent-ia-decryptage-guide-daction/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "48 % des victimes de ransomwares en 2025 sont des PME et ETI. Pourtant, peu ont demandé à leurs fournisseurs IA en production le moindre justificatif de sécurité. La question n'est pas si, c'est quand.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2130907577894461860",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-10-060848.png?v=060848"
   }
 ]
