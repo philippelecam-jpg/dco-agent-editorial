@@ -1,15 +1,6 @@
 [
   {
     "date": "Dimanche 8 novembre 2026",
-    "timestamp": "2026-11-08T09:25:05.854378",
-    "theme": "Actualité décryptée",
-    "sujet": "Baromètre France Num 2026 : 53 % des PME utilisent l'IA, mais la montée en compétences reste à la traîne",
-    "post_x": "Baromètre France Num : 53 % des PME utilisent l'IA, +19 points en un an. La diffusion est là. La préparation, elle, n'a pas suivi au même rythme. Un outil déployé sans structure n'accélère pas la performance. Il accélère ce qui existe déjà, y compris le désordre.",
-    "tweet_url": "",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-08-092405-weekend.png?v=092405"
-  },
-  {
-    "date": "Dimanche 8 novembre 2026",
     "timestamp": "2026-11-08T15:50:55.767224",
     "theme": "Actualité décryptée",
     "sujet": "Catalogue DGE / Hub France IA : 88 solutions souveraines pour PME et ETI, ce qu'il ne résout pas",
@@ -368,5 +359,18 @@
     "post_x": "48 % des victimes de ransomwares en 2025 sont des PME et ETI. Pourtant, peu ont demandé à leurs fournisseurs IA en production le moindre justificatif de sécurité. La question n'est pas si, c'est quand.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2130907577894461860",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-10-060848.png?v=060848"
+  },
+  {
+    "date": "Vendredi 11 décembre 2026",
+    "timestamp": "2026-12-11T06:09:36.965548",
+    "theme": "Management et formation",
+    "sujet": "Quand un technicien acquitte une alerte IA sans procédure : quel geste métier un manager doit-il faire pratiquer chaque semaine pour que la revue humaine reste réelle",
+    "angle": "Terrain et missions clients. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Dans une PME industrielle, un assistant de maintenance prédictive ou de contrôle qualité génère des alertes que les techniciens acquittent en quelques secondes, sans procédure formelle et sans tracer leur décision. Le manager de terrain considère que ses équipes ont été formées et que l'outil fonctionne. Mais il ne sait pas si la revue humaine est réelle ou si elle est devenue un clic automatique. L'angle traite de la décision managériale concrète que cela impose : définir un geste métier hebdomadaire, observable et vérifiable, qui permet au manager de s'assurer que ses équipes exercent bien un jugement sur les sorties de l'outil et non une validation de forme. Cet angle est distinct des sujets déjà traités sur la formation IA et les règles collectives : il porte sur la pratique répétée après formation, au niveau du manager de proximité, et non sur la politique d'entreprise. Exemple hypothétique d'un responsable de production dont les techniciens acquittent en moyenne 23 alertes par jour sans qu'aucune ne soit documentée comme contestée ou différée depuis le déploiement.",
+    "question_metier": "Quel geste métier concret et vérifiable votre organisation demande-t-elle à ses managers de faire pratiquer chaque semaine pour s'assurer que la revue humaine des sorties IA reste un jugement réel et non une validation automatique ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "23 alertes acquittées par jour. Zéro contestée depuis le déploiement. Ce n'est pas un signe que l'outil fonctionne bien. C'est un signe que la revue humaine a disparu.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2131269942531993677",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-11-060842.png?v=060843"
   }
 ]
