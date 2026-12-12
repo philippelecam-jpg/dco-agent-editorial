@@ -1,14 +1,5 @@
 [
   {
-    "date": "Dimanche 8 novembre 2026",
-    "timestamp": "2026-11-08T15:50:55.767224",
-    "theme": "Actualité décryptée",
-    "sujet": "Catalogue DGE / Hub France IA : 88 solutions souveraines pour PME et ETI, ce qu'il ne résout pas",
-    "post_x": "La DGE et Hub France IA viennent de référencer 88 solutions IA souveraines pour les PME. Un catalogue utile. Mais un outil référencé ne sait pas sur quelle connaissance il va s'appuyer. Ça, c'est votre travail. Avant.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2119457625314087076",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-08-154955-weekend.png?v=154955"
-  },
-  {
     "date": "Lundi 9 novembre 2026",
     "timestamp": "2026-11-09T06:08:41.927411",
     "theme": "L'Entreprise OS",
@@ -372,5 +363,22 @@
     "post_x": "23 alertes acquittées par jour. Zéro contestée depuis le déploiement. Ce n'est pas un signe que l'outil fonctionne bien. C'est un signe que la revue humaine a disparu.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2131269942531993677",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-11-060842.png?v=060843"
+  },
+  {
+    "date": "Samedi 12 décembre 2026",
+    "timestamp": "2026-12-12T09:25:43.936779",
+    "theme": "Données et connaissance",
+    "format": "Actualité décryptée",
+    "sujet": "Mise en demeure CNIL des Finances publiques après un vol massif : ce que l'absence de MFA sur une grande base de données révèle sur les angles morts des PME qui centralisent leurs données pour alimenter un assistant interne",
+    "angle": "Regard de fond avec actualité décryptée. Le 10 décembre 2026, la CNIL a mis en demeure le ministère de l'Action et des Comptes publics à la suite de deux violations de données concernant 678 000 particuliers et professionnels. L'agence a explicitement cité l'absence d'authentification multifacteur sur les grandes bases de données sensibles comme facteur aggravant. Ce signal est directement transposable à une décision que beaucoup de PME n'ont pas encore prise : lorsqu'une organisation centralise ses données métier pour alimenter un assistant interne (base documentaire, base client, données RH), elle crée une cible que ses dispositifs d'accès existants ne protègent pas toujours au niveau requis. L'angle traite de la décision de gouvernance des accès aux données qui alimentent un assistant, distincte des sujets déjà traités sur la fraîcheur des sources et l'inventaire des outils : il s'agit ici de décider qui a le droit d'accéder à quoi dans la base de connaissance de l'assistant, comment ces droits sont documentés, et si un MFA est en place sur les comptes de service utilisés par l'assistant lui-même. Exemple hypothétique d'une ETI dont l'assistant interne se connecte à une base documentaire via un compte de service partagé sans MFA, créant un point d'entrée non protégé sur l'ensemble de la base.",
+    "question_metier": "Dans votre organisation, qui est responsable de vérifier que les accès aux bases de données qui alimentent vos assistants IA internes sont protégés par des dispositifs équivalents à ceux exigés pour les accès humains, et cette vérification a-t-elle été réalisée depuis le déploiement ?",
+    "sources": [
+      "https://www.dpo-partage.fr/notification-violation-donnees-cnil-novembre-2026-maileva/",
+      "https://www.dpo-partage.fr/ia-chiffrement-alerte-anssi-decembre-2026/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "La CNIL vient de mettre en demeure les Finances publiques. 678 000 données volées. Facteur aggravant cité : pas de MFA sur la base. Ce signal vaut pour votre assistant interne aussi. Qui contrôle les accès à ce qu'il sait ? #RGPD #GouvernanceIA",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2131681873332162920",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-12-092452-weekend.png?v=092452"
   }
 ]
