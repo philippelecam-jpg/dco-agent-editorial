@@ -1,14 +1,5 @@
 [
   {
-    "date": "Lundi 9 novembre 2026",
-    "timestamp": "2026-11-09T06:08:41.927411",
-    "theme": "L'Entreprise OS",
-    "sujet": "L'Entreprise OS : la fonction Traiter, là où la connaissance devient décision",
-    "post_x": "Stocker la connaissance, c'est bien. La faire circuler dans vos décisions, c'est autre chose. C'est la fonction Traiter de l'Entreprise OS. Sans elle, votre base de connaissance reste une bibliothèque vide.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2119673339136655364",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-09-060757.png?v=060758"
-  },
-  {
     "date": "Mardi 10 novembre 2026",
     "timestamp": "2026-11-10T06:08:47.573732",
     "theme": "Terrain et missions clients",
@@ -380,5 +371,19 @@
     "post_x": "La CNIL vient de mettre en demeure les Finances publiques. 678 000 données volées. Facteur aggravant cité : pas de MFA sur la base. Ce signal vaut pour votre assistant interne aussi. Qui contrôle les accès à ce qu'il sait ? #RGPD #GouvernanceIA",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2131681873332162920",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-12-092452-weekend.png?v=092452"
+  },
+  {
+    "date": "Dimanche 13 décembre 2026",
+    "timestamp": "2026-12-13T09:25:43.525660",
+    "theme": "Données et connaissance",
+    "format": "Regard de fond",
+    "sujet": "Règles métier extraites de documents contradictoires : qui valide ce que l'assistant a retenu quand deux sources ne disent pas la même chose",
+    "angle": "Regard de fond. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Quand une organisation alimente un assistant interne avec plusieurs documents de référence (procédures internes, notes de service, contrats cadres), elle suppose implicitement que ces documents sont cohérents entre eux. Ce n'est presque jamais le cas. Une procédure de 2023 et une note de service de 2025 peuvent décrire deux règles contradictoires sur la même situation, et l'assistant, confronté aux deux, restitue l'une ou l'autre sans signaler le conflit. L'angle traite de la décision de gouvernance de la connaissance que cela impose, distincte des sujets déjà traités sur la fraîcheur des sources et les droits d'accès : il s'agit ici de décider qui est en charge de détecter les contradictions entre documents sources, qui tranche quand deux règles métier sont incompatibles, et comment la version validée est formellement substituée aux précédentes dans la base de l'assistant. Exemple hypothétique d'une ETI de services dont l'assistant interne restitue alternativement deux délais de traitement différents pour le même type de réclamation client, selon que la requête active la procédure de 2022 ou le guide opérationnel mis à jour en 2024, sans qu'aucun responsable n'ait jamais été désigné pour arbitrer entre les deux.",
+    "question_metier": "Dans votre organisation, qui est en charge de détecter les contradictions entre les documents qui alimentent votre assistant interne, et quel processus permet de trancher entre deux règles métier incompatibles et de s'assurer que la version obsolète ne reste pas accessible à l'assistant ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Votre assistant interne restitue une règle métier. Mais si deux documents sources se contredisent, il choisit l'une ou l'autre sans vous le dire. Qui détecte le conflit ? Qui tranche ? C'est une décision de gouvernance, pas un réglage technique.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2132044261155852627",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-13-092442-weekend.png?v=092442"
   }
 ]
