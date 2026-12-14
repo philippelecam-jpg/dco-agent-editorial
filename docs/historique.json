@@ -1,14 +1,5 @@
 [
   {
-    "date": "Mercredi 11 novembre 2026",
-    "timestamp": "2026-11-11T06:08:57.404444",
-    "theme": "Méthode Cartographier → Éliciter → Codifier",
-    "sujet": "Éliciter, c'est l'étape que personne ne veut faire. Et la seule qui compte vraiment.",
-    "post_x": "Éliciter, c'est faire sortir ce que les experts savent sans savoir qu'ils le savent. Pas de formulaire. Pas de réunion de plus. Une méthode. Sans ça, vous codifiez du vide.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2120398138301170104",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-11-060803.png?v=060803"
-  },
-  {
     "date": "Jeudi 12 novembre 2026",
     "timestamp": "2026-11-12T06:08:59.511132",
     "theme": "Gouvernance et réglementation IA",
@@ -392,5 +383,18 @@
     "post_x": "Ministère du Travail attaqué, l'ANSSI en cellule de crise. Question pour les PME : si un incident touche votre assistant RH interne ce soir, qui décide de le déconnecter ? Sur quelle alerte ? Cette procédure a-t-elle été testée ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2132274081693421722",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-14-003755-weekend.png?v=003756"
+  },
+  {
+    "date": "Lundi 14 décembre 2026",
+    "timestamp": "2026-12-14T06:09:26.405238",
+    "theme": "Agents et automatisation",
+    "sujet": "Article 50 du règlement IA en vigueur depuis août 2026 : quelles actions un agent doit-il interrompre pour signaler qu'il agit au nom d'une machine ?",
+    "angle": "Terrain et missions clients. L'obligation de transparence de l'article 50 du règlement IA est applicable depuis le 2 août 2026. Pour un responsable opérations ou un DSI de PME, cette règle crée une décision concrète sur la conception des enchaînements d'actions automatisées : quand un agent envoie un e-mail, met à jour une fiche client ou répond à une demande d'achat, à quel moment doit-il signaler explicitement qu'il agit en tant que système automatisé, et qui dans l'organisation est responsable de vérifier que ce signal est effectivement émis avant chaque action concernée ? L'angle traite de la décision de paramétrage et de validation humaine que cette obligation impose, distincte des sujets déjà traités sur les seuils de validation achats et la reprise après interruption. Exemple hypothétique d'une ETI de services B2B dont un agent de qualification de leads envoie des e-mails de relance en nom propre, sans mention que l'émetteur est un système automatisé, exposant l'organisation à un manquement réglementaire documenté.",
+    "question_metier": "Pour chaque action déclenchée par un agent IA dans votre organisation qui implique un contact avec un tiers, qui est responsable de vérifier que le signal de transparence exigé par l'article 50 du règlement IA est effectivement émis, et cette vérification est-elle codifiée dans les paramètres de l'agent ou laissée à l'appréciation des équipes ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Article 50 du règlement IA : depuis août 2026, un agent qui envoie un e-mail sans signaler qu'il est automatisé expose l'organisation à un manquement documenté. Qui vérifie, chez vous, que ce signal part avant chaque action ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2132357102421098592",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-14-060841.png?v=060841"
   }
 ]
