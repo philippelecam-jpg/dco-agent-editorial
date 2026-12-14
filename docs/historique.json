@@ -1,14 +1,5 @@
 [
   {
-    "date": "Mardi 10 novembre 2026",
-    "timestamp": "2026-11-10T06:08:47.573732",
-    "theme": "Terrain et missions clients",
-    "sujet": "Quand l'IA arrive dans une PME qui ne sait pas ce qu'elle sait",
-    "post_x": "Un dirigeant voulait un agent IA pour ses devis. On a passé deux jours à chercher la connaissance métier. Elle était dans trois têtes, zéro document. L'IA attendra.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2120035751886987668",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-10-060803.png?v=060803"
-  },
-  {
     "date": "Mercredi 11 novembre 2026",
     "timestamp": "2026-11-11T06:08:57.404444",
     "theme": "Méthode Cartographier → Éliciter → Codifier",
@@ -385,5 +376,21 @@
     "post_x": "Votre assistant interne restitue une règle métier. Mais si deux documents sources se contredisent, il choisit l'une ou l'autre sans vous le dire. Qui détecte le conflit ? Qui tranche ? C'est une décision de gouvernance, pas un réglage technique.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2132044261155852627",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-13-092442-weekend.png?v=092442"
+  },
+  {
+    "date": "Lundi 14 décembre 2026",
+    "timestamp": "2026-12-14T00:38:58.515682",
+    "theme": "Gouvernance et sécurité",
+    "format": "Actualité décryptée",
+    "sujet": "Cyberattaque au ministère du Travail et de la Santé : ce que la mobilisation de l'ANSSI révèle sur les angles morts des PME qui connectent un assistant interne à des données RH ou sociales",
+    "angle": "Regard de fond avec actualité décryptée. Une cyberattaque visant le ministère du Travail et de la Santé a conduit l'ANSSI à activer une cellule de crise (source datée de 1 day ago). Pour un DG ou un DSI de PME, ce fait n'est pas un sujet réservé aux administrations. Il pose une question de gouvernance directement transposable : lorsqu'un assistant interne est connecté à des données RH, sociales ou de paie, qui dans l'organisation est en charge de journaliser les événements liés à cet assistant, et qui décide de le déconnecter ou de le basculer en mode dégradé si un incident touche un fournisseur ou une infrastructure partagée ? L'angle traite de la décision de désignation préalable d'un responsable d'incident pour chaque assistant connecté à des données sensibles, distincte des sujets déjà traités sur les droits d'accès et la remise en service après incident. Exemple hypothétique d'une ETI dont l'assistant RH interne reste actif et connecté à la base de données salariales pendant 72 heures après un incident de sécurité, faute de procédure de déconnexion désignée.",
+    "question_metier": "Pour chaque assistant interne connecté à des données RH ou sociales dans votre organisation, qui est désigné pour décider de le déconnecter en cas d'incident de sécurité, sur quelle alerte cette décision est-elle déclenchée, et cette procédure a-t-elle été testée au moins une fois depuis le déploiement ?",
+    "sources": [
+      "https://www.cyberattaque.org/le-ministere-du-travail-et-de-la-sante-active-une-cellule-de-crise-apres-une-cyberattaque/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Ministère du Travail attaqué, l'ANSSI en cellule de crise. Question pour les PME : si un incident touche votre assistant RH interne ce soir, qui décide de le déconnecter ? Sur quelle alerte ? Cette procédure a-t-elle été testée ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2132274081693421722",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-14-003755-weekend.png?v=003756"
   }
 ]
