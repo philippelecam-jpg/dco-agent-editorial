@@ -1,14 +1,5 @@
 [
   {
-    "date": "Jeudi 12 novembre 2026",
-    "timestamp": "2026-11-12T06:08:59.511132",
-    "theme": "Gouvernance et réglementation IA",
-    "sujet": "AI Act : ce que les PME doivent faire concrètement maintenant",
-    "post_x": "L'AI Act n'est pas une menace pour les PME. C'est un miroir. Il révèle ce que vous n'avez pas encore structuré.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2120760535977209863",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-12-060805.png?v=060805"
-  },
-  {
     "date": "Vendredi 13 novembre 2026",
     "timestamp": "2026-11-13T06:08:49.585403",
     "theme": "Formation et culture IA",
@@ -396,5 +387,18 @@
     "post_x": "Article 50 du règlement IA : depuis août 2026, un agent qui envoie un e-mail sans signaler qu'il est automatisé expose l'organisation à un manquement documenté. Qui vérifie, chez vous, que ce signal part avant chaque action ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2132357102421098592",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-14-060841.png?v=060841"
+  },
+  {
+    "date": "Mardi 15 décembre 2026",
+    "timestamp": "2026-12-15T06:09:38.134046",
+    "theme": "Données et connaissance",
+    "sujet": "Quelle preuve de provenance conserver pour un chiffre produit par un assistant financier interne",
+    "angle": "Terrain et missions clients. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Un DAF d'ETI utilise un assistant interne pour produire des synthèses financières à destination du conseil d'administration. L'assistant agrège des données issues de plusieurs sources (ERP, tableaux de bord, fichiers de reporting) et restitue un chiffre consolidé. Deux semaines plus tard, ce chiffre est contesté lors d'un audit. Personne ne sait quelle version de quelle source a été utilisée, à quelle date, ni si les données avaient été validées avant l'agrégation. L'angle traite de la décision de traçabilité de la provenance des données, distincte des sujets déjà traités sur la fraîcheur des sources et les documents contradictoires. Il s'agit ici de décider, pour chaque type de chiffre produit par un assistant financier, quelle preuve de provenance doit être conservée, sous quelle forme, et qui est responsable de sa production au moment de la requête. Exemple hypothétique d'une ETI dont l'assistant financier produit chaque mois un tableau de bord sans journaliser ni la version des sources utilisées ni la date d'extraction, rendant impossible toute reconstruction en cas de désaccord lors d'un audit.",
+    "question_metier": "Pour chaque chiffre produit par un assistant financier interne dans votre organisation, quelle preuve de provenance doit être conservée pour permettre une reconstruction en cas de contestation, et qui est responsable de s'assurer que cette trace est générée au moment de la requête ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Un chiffre produit par un assistant financier sans trace de sa source n'est pas un chiffre. C'est une opinion.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2132719496691683770",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-15-060843.png?v=060843"
   }
 ]
