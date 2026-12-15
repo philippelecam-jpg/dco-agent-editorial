@@ -1,8 +1,11 @@
 {
   "youtube_id": "-HmJRx_Frfk",
-  "statut": "publication_demandee",
+  "statut": "publie",
   "account_id": "17841462641742654",
   "container_id": "17999265876088059",
   "tentative": "49609634961:1",
-  "source_run_id": "49609634961"
+  "source_run_id": "49609634961",
+  "media_id": "18107460743445433",
+  "permalink": "https://www.instagram.com/reel/Dg-omE5zvIE/",
+  "label_ia": true
 }
