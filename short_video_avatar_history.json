@@ -25,7 +25,8 @@
     "https://www.clubic.com/actualite-640150-panne-massive-impots-assurance-maladie-plusieurs-sites-officiels-inaccessibles-ce-jeudi.html",
     "https://www.blogdumoderateur.com/gemini-conserver-discussions-plus-longtemps/",
     "https://www.01net.com/actualites/1000-creneaux-24h-pourquoi-voitures-electriques-chinoises-tournent-rond-dans-parkings-nuit.html",
-    "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/"
+    "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/",
+    "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/"
   ],
   "scripts": [
     {
@@ -207,6 +208,20 @@
         "id": "formation",
         "image": "assets/rachel/formation.png",
         "family": "organisation",
+        "fallback": false
+      }
+    },
+    {
+      "date": "2026-12-15T18:06:13.031768",
+      "source": "actualite",
+      "titre": "Nvidia domine l'IA grâce à vingt ans d'avance",
+      "video_id": "-HmJRx_Frfk",
+      "accroche": "Nvidia fabrique les puces qui font tourner presque toute l'IA mondiale.",
+      "conclusion": "Mais déloger Nvidia, ça prendra du temps.",
+      "rachel_look": {
+        "id": "originale",
+        "image": "assets/rachel/originale.png",
+        "family": "outils",
         "fallback": false
       }
     }

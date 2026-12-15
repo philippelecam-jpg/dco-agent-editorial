@@ -111,5 +111,22 @@
       "family": "outils",
       "fallback": false
     }
+  },
+  {
+    "date": "2026-12-15T18:06:12.097197+00:00",
+    "titre": "Nvidia domine l'IA grâce à vingt ans d'avance",
+    "video_id": "-HmJRx_Frfk",
+    "format": "avatar",
+    "playlist": "Agents IA et outils",
+    "playlist_id": "PLSA1kBoe79Mk",
+    "statut": "publié",
+    "accroche": "Nvidia fabrique les puces qui font tourner presque toute l'IA mondiale.",
+    "conclusion": "Mais déloger Nvidia, ça prendra du temps.",
+    "rachel_look": {
+      "id": "originale",
+      "image": "assets/rachel/originale.png",
+      "family": "outils",
+      "fallback": false
+    }
   }
 ]
