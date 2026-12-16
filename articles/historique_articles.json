@@ -1,13 +1,5 @@
 [
   {
-    "date": "Mardi 25 août 2026",
-    "timestamp": "2026-08-25T17:15:25.028613",
-    "theme": "Gouvernance et réglementation IA",
-    "titre": "Charte IA interne : ce que votre entreprise doit décider avant de déployer",
-    "dossier": "articles/drafts/2026-08-25-charte-ia-interne-ce-que-votre-entreprise-doit-decider",
-    "pr_site": "https://github.com/Decisions-Co/DecisionsandCo.com/pull/6"
-  },
-  {
     "date": "Mercredi 26 août 2026",
     "timestamp": "2026-08-26T06:44:55.204618",
     "theme": "Méthode Cartographier → Éliciter → Codifier",
@@ -185,6 +177,19 @@
     "theme": "Usages métier",
     "titre": "Achats et IA : cartographiez vos règles implicites avant de connecter quoi que ce soit",
     "dossier": "articles/drafts/2026-12-09-achats-et-ia-cartographiez-vos-regles-implicites-avant-de",
+    "pr_site": null
+  },
+  {
+    "date": "Mercredi 16 décembre 2026",
+    "sujet": "Droits d'accès différenciés à la base de connaissance d'un assistant interne : qui voit quoi, et qui en décide",
+    "angle": "Éliciter. Dans la plupart des PME et ETI qui déploient un assistant interne connecté à une base documentaire, les droits d'accès sont définis une fois au moment du déploiement, puis figés. Or la base contient souvent des documents à sensibilité variable, des contrats cadres, des données RH, des conditions tarifaires fournisseurs, des procédures internes. L'assistant, lui, n'applique pas de distinction selon l'interlocuteur : il restitue ce qu'il trouve. L'angle traite de la décision d'élicitation des règles de visibilité que cela impose, distincte des sujets déjà traités sur les droits d'accès aux bases d'alimentation (angle sécurité) et sur la fraîcheur des sources (angle gouvernance) : il s'agit ici de décider, pour chaque catégorie de document ingéré, quels profils utilisateurs peuvent en recevoir une restitution, qui pose ces règles de visibilité différenciée, et comment elles sont codifiées dans le paramétrage de l'assistant. Exemple hypothétique d'une ETI dont l'assistant interne restitue à un commercial junior, sur sa requête, des extraits de contrats cadres clients réservés à la direction commerciale, sans qu'aucune règle de visibilité n'ait jamais été définie lors du déploiement.",
+    "question_metier": "Pour chaque catégorie de document qui alimente votre assistant interne, qui dans votre organisation décide quels profils utilisateurs peuvent en recevoir une restitution, et ces règles de visibilité sont-elles codifiées dans le paramétrage ou laissées à la discrétion de l'outil ?",
+    "sources": [],
+    "statut": "brouillon enregistré",
+    "timestamp": "2026-12-16T06:16:19.353499",
+    "theme": "Données et connaissance",
+    "titre": "Votre assistant interne voit tout. Avez-vous décidé qui peut recevoir quoi",
+    "dossier": "articles/drafts/2026-12-16-votre-assistant-interne-voit-tout-avez-vous-decide-qui-peut",
     "pr_site": null
   }
 ]
