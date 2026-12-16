@@ -1,14 +1,5 @@
 [
   {
-    "date": "Vendredi 13 novembre 2026",
-    "timestamp": "2026-11-13T06:08:49.585403",
-    "theme": "Formation et culture IA",
-    "sujet": "Formation IA : ce qu'elle change, et ce qu'elle ne change pas",
-    "post_x": "Une formation IA sans connaissance structurée, c'est apprendre à conduire sur une route qui n'existe pas encore. L'outil ne suffit pas. La matière, si.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2121122923767546282",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-13-060804.png?v=060805"
-  },
-  {
     "date": "Samedi 14 novembre 2026",
     "timestamp": "2026-11-14T09:25:02.180495",
     "theme": "Actualité décryptée",
@@ -400,5 +391,21 @@
     "post_x": "Un chiffre produit par un assistant financier sans trace de sa source n'est pas un chiffre. C'est une opinion.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2132719496691683770",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-15-060843.png?v=060843"
+  },
+  {
+    "date": "Mercredi 16 décembre 2026",
+    "timestamp": "2026-12-16T06:10:12.283770",
+    "theme": "ROI et déploiement",
+    "sujet": "Quand la moitié des PME utilisent des solutions IA gratuites : ce que ce choix rend impossible à mesurer au moment de décider un passage à l'échelle",
+    "angle": "Méthode Cartographier, Éliciter, Codifier. Le baromètre Bpifrance Le Lab indique que près de la moitié des PME et ETI qui utilisent l'IA s'appuient sur des solutions gratuites ou prêtes à l'emploi. Ce choix est rationnel à l'entrée, mais il crée un angle mort au moment de décider si un usage mérite d'être généralisé : sans coût documenté, sans contrat de service et sans journal d'utilisation, l'organisation ne dispose d'aucune baseline pour calculer un coût complet, mesurer un taux d'exception ou justifier un investissement dans une solution plus robuste. L'angle traite de la décision de mesure préalable que ce choix impose, distincte des sujets déjà traités sur la mesure des gains et l'analyse des cas en échec : il s'agit ici de décider, avant tout passage à l'échelle, comment construire une référence de coût et de qualité sur un usage qui n'a jusqu'ici généré aucune donnée de suivi formalisée. Exemple hypothétique d'une PME de conseil dont les consultants utilisent depuis six mois un outil gratuit pour préparer des livrables clients, sans que personne n'ait mesuré le temps consacré à la correction des sorties ni le volume de cas où l'outil a été abandonné en cours de tâche.",
+    "question_metier": "Lorsqu'un usage IA repose sur un outil gratuit sans journal d'utilisation ni contrat de service, comment votre organisation construit-elle la baseline de coût et de qualité nécessaire pour décider objectivement de le généraliser ou de le remplacer par une solution plus robuste ?",
+    "sources": [
+      "https://laboussolesociale.fr/intelligence-artificielle-pme-etat-des-lieux/",
+      "https://www.inup-marketing-com.com/post/intelligence-artificielle-pme-usages-pieges"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Près d'une PME sur deux utilise l'IA gratuitement. Résultat : zéro baseline, zéro mesure, zéro décision objective quand vient le moment de généraliser. L'outil gratuit n'est pas le problème. L'absence de données l'est.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2133081901800059022",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-16-060847.png?v=060847"
   }
 ]
