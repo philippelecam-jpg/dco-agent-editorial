@@ -1,15 +1,6 @@
 [
   {
     "date": "Samedi 14 novembre 2026",
-    "timestamp": "2026-11-14T09:25:02.180495",
-    "theme": "Actualité décryptée",
-    "sujet": "Anthropic lance Claude for Manufacturing : ce que ça révèle sur la connaissance métier dans l'industrie",
-    "post_x": "Anthropic lance un LLM \"pour l'industrie\". Il connaît le secteur en général. Pas votre usine. Pas vos process. Pas ce que sait votre chef d'atelier depuis 18 ans. Ça, c'est votre travail. Avant.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2121534837857083864",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-14-092401-weekend.png?v=092401"
-  },
-  {
-    "date": "Samedi 14 novembre 2026",
     "timestamp": "2026-11-14T15:38:36.699186",
     "theme": "Actualité décryptée",
     "sujet": "ChatGPT Wallet : les agents IA peuvent désormais acheter à votre place",
@@ -407,5 +398,18 @@
     "post_x": "Près d'une PME sur deux utilise l'IA gratuitement. Résultat : zéro baseline, zéro mesure, zéro décision objective quand vient le moment de généraliser. L'outil gratuit n'est pas le problème. L'absence de données l'est.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2133081901800059022",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-16-060847.png?v=060847"
+  },
+  {
+    "date": "Jeudi 17 décembre 2026",
+    "timestamp": "2026-12-17T06:09:29.349092",
+    "theme": "Management et formation",
+    "sujet": "70 % des cadres de grandes entreprises se sentent accompagnés sur l'IA contre 53 % en PME : ce que cet écart révèle sur le rôle concret du manager de proximité dans l'ancrage des usages",
+    "angle": "Regard de fond. L'enquête Apec de mai 2026 indique que 70 % des cadres de grandes entreprises estiment que leur employeur accompagne ou encourage l'usage de l'IA, contre 53 % en PME et 45 % en TPE. Cet écart ne s'explique pas uniquement par des budgets de formation différents. Il signale une différence de rôle attribué au manager de proximité : dans les grandes organisations, le manager intermédiaire est souvent désigné comme relais de pratique. Dans les PME, cette fonction reste implicite ou absente. L'angle traite de la décision managériale que cet écart impose, distincte des sujets déjà traités sur les règles collectives, la revue humaine et les gestes métier hebdomadaires : il s'agit ici de décider comment un manager de PME, sans dispositif RH dédié, peut organiser l'apprentissage au travail de son équipe sur l'IA, quels gestes concrets lui reviennent, et à partir de quel moment une bonne pratique individuelle doit être transmise à l'équipe par le manager plutôt qu'attendue de chaque collaborateur. Exemple hypothétique d'une PME de services dont deux commerciaux utilisent l'IA pour préparer leurs comptes rendus de visite et en tirent un gain réel, sans que leur manager n'ait jamais organisé le partage de cette pratique avec les six autres membres de l'équipe.",
+    "question_metier": "Dans votre organisation, quels gestes concrets le manager de proximité doit-il assumer pour ancrer les usages IA dans son équipe, et qui lui a explicitement confié ce rôle depuis le déploiement ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "53 % des cadres en PME se sentent accompagnés sur l'IA. L'écart avec les grandes entreprises ne tient pas aux budgets. Il tient au manager de proximité, et à ce qu'on lui a explicitement confié comme rôle.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2133444277690585528",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-17-060844.png?v=060844"
   }
 ]
