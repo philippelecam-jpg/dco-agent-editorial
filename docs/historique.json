@@ -1,14 +1,5 @@
 [
   {
-    "date": "Samedi 14 novembre 2026",
-    "timestamp": "2026-11-14T15:38:36.699186",
-    "theme": "Actualité décryptée",
-    "sujet": "ChatGPT Wallet : les agents IA peuvent désormais acheter à votre place",
-    "post_x": "OpenAI lance ChatGPT Wallet : un agent IA qui achète pour vous. Utile. Mais avant de déléguer la décision d'achat à une IA, encore faut-il lui avoir dit ce que vous achetez, pourquoi, et selon quelles règles.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2121628849519972726",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-14-153734-weekend.png?v=153735"
-  },
-  {
     "date": "Dimanche 15 novembre 2026",
     "timestamp": "2026-11-15T09:25:18.010443",
     "theme": "Actualité décryptée",
@@ -411,5 +402,18 @@
     "post_x": "53 % des cadres en PME se sentent accompagnés sur l'IA. L'écart avec les grandes entreprises ne tient pas aux budgets. Il tient au manager de proximité, et à ce qu'on lui a explicitement confié comme rôle.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2133444277690585528",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-17-060844.png?v=060844"
+  },
+  {
+    "date": "Vendredi 18 décembre 2026",
+    "timestamp": "2026-12-18T06:09:42.980391",
+    "theme": "Agents et automatisation",
+    "sujet": "Quelles actions peut-on ouvrir à un agent sur un outil RH avant de lui donner le droit d'écriture",
+    "angle": "Terrain et missions clients. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Un DSI d'ETI configure un agent connecté au SIRH pour automatiser des tâches RH courantes : mise à jour de données d'entrée de collaborateur, envoi de rappels de signature, consultation de soldes de congés. La tentation est d'ouvrir rapidement le droit d'écriture pour que l'agent agisse sans friction. Mais avant ce seuil, un palier intermédiaire existe : l'agent peut lire, préparer, proposer et notifier, sans modifier. La décision concrète à prendre est de cartographier, action par action, ce que l'agent peut faire en lecture seule avec un impact métier réel, et ce qui exige une modification effective de la base, avec les risques que cela implique sur des données personnelles sensibles. Exemple hypothétique d'une ETI de services dont l'agent RH reçoit le droit d'écriture sur les fiches salariés dès le premier mois de déploiement, sans que personne n'ait formalisé les actions qui auraient pu rester en lecture et les conditions d'élargissement progressif des droits.",
+    "question_metier": "Dans votre organisation, qui est responsable de définir, action par action, ce qu'un agent connecté à votre outil RH peut faire sans droit d'écriture, et quel critère conditionne l'ouverture de ce droit au-delà du palier de lecture et de proposition ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Un agent connecté au SIRH peut lire, préparer et notifier sans toucher une seule donnée. Ce palier intermédiaire existe. La plupart des équipes le sautent.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2133806680840233415",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-18-060848.png?v=060848"
   }
 ]
