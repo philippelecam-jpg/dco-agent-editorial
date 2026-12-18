@@ -1,5 +1,5 @@
 {
-  "last_theme_index": 3,
+  "last_theme_index": 4,
   "angles_par_theme": {
     "Travail": [
       "L'organisation du travail face aux reconfigurations technologiques et managériales",
@@ -23,7 +23,8 @@
     ],
     "Gouvernance et pouvoir": [
       "La recomposition des institutions face à la montée des contre-pouvoirs numériques et citoyens",
-      "Comment les individus et les communautés redéfinissent leur rapport à l'obéissance, au consentement et à l'autorité dans leur vie quotidienne"
+      "Comment les individus et les communautés redéfinissent leur rapport à l'obéissance, au consentement et à l'autorité dans leur vie quotidienne",
+      "Comment le contrôle des infrastructures critiques (data, énergie, monnaie) redistribue-t-il concrètement le pouvoir entre territoires et acteurs ?"
     ],
     "Éducation et transmission": [
       "L'évolution des institutions scolaires face aux nouvelles formes d'apprentissage décentralisé et continu",
@@ -156,6 +157,21 @@
         "id": "prospective",
         "image": "assets/rachel/prospective.png",
         "family": "outils",
+        "fallback": false
+      }
+    },
+    {
+      "date": "2026-12-18T10:21:22.536356",
+      "theme": "Gouvernance et pouvoir",
+      "angle": "Comment le contrôle des infrastructures critiques (data, énergie, monnaie) redistribue-t-il concrètement le pouvoir entre territoires et acteurs ?",
+      "titre": "Câbles sous-marins : qui les pose fait les règles",
+      "video_id": "kDpssOTiXTc",
+      "accroche": "Des fils au fond des océans transportent 95 % des données mondiales.",
+      "conclusion": "Ceux qui arrivent avec le câble arrivent avec les conditions.",
+      "rachel_look": {
+        "id": "bureau",
+        "image": "assets/rachel/bureau.png",
+        "family": "organisation",
         "fallback": false
       }
     }
