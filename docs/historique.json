@@ -1,14 +1,5 @@
 [
   {
-    "date": "Lundi 16 novembre 2026",
-    "timestamp": "2026-11-16T06:08:58.649186",
-    "theme": "L'Entreprise OS",
-    "sujet": "L'Entreprise OS : votre organisation a besoin d'un nouveau système d'exploitation",
-    "post_x": "Votre SI stocke des données. L'Entreprise OS, lui, fait circuler la connaissance là où les décisions se prennent. Ce n'est pas la même chose.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2122210083656614230",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-16-060804.png?v=060804"
-  },
-  {
     "date": "Mardi 17 novembre 2026",
     "timestamp": "2026-11-17T06:08:51.952914",
     "theme": "Terrain et missions clients",
@@ -423,5 +414,22 @@
     "post_x": "La CNIL vient de mettre en demeure la DGFiP pour des accès trop larges sur 678 000 dossiers fiscaux. Ce signal concerne aussi vos assistants internes. Votre base de connaissance génère-t-elle un journal d'accès nominatif ? Sans lui, impossible de répondre à la CNIL.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2134218746101465548",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-19-092519-weekend.png?v=092520"
+  },
+  {
+    "date": "Samedi 19 décembre 2026",
+    "timestamp": "2026-12-19T14:56:18.307442",
+    "theme": "Fournisseurs et résilience",
+    "format": "Actualité décryptée",
+    "sujet": "G7 cybersécurité : ce que la déclaration finale sur les TPE-PME impose de vérifier sur vos fournisseurs IA avant la fin d'année",
+    "angle": "Regard de fond avec actualité décryptée. Le groupe de travail G7 sur la cybersécurité, présidé par l'ANSSI, a clos ses travaux à Paris et publié une déclaration spécifique sur le renforcement de la sécurité des TPE et PME (source datée de 7 days ago). Ce signal institutionnel pose une question que peu de dirigeants de PME ont traitée sous cet angle précis : lorsqu'un fournisseur IA en production subit un changement de modèle de sécurité, une cession ou une modification de ses conditions contractuelles, comment l'organisation le détecte-t-elle, et qui est en charge d'évaluer si ce changement dégrade un contrôle métier existant ? L'angle traite de la décision de surveillance active des fournisseurs IA, distincte des sujets déjà traités sur la continuité en cas d'indisponibilité et sur la cartographie des fonctions critiques. Il s'agit ici de décider qui surveille les signaux faibles émis par chaque fournisseur IA en production, sur quelle fréquence, et quel niveau de changement déclenche une réévaluation formelle avant que la dépendance ne devienne un risque non couvert. Exemple hypothétique d'une ETI de services dont le fournisseur d'assistant de qualification commerciale modifie silencieusement ses conditions de sous-traitance de données en novembre 2026, sans qu'aucun responsable dans l'organisation n'ait de processus pour le détecter avant le renouvellement annuel du contrat.",
+    "question_metier": "Pour chaque fournisseur IA en production dans votre organisation, qui est responsable de surveiller les changements contractuels, techniques ou réglementaires susceptibles de dégrader un contrôle métier, et quel niveau de changement déclenche une réévaluation formelle avant que la dépendance ne devienne un risque non couvert ?",
+    "sources": [
+      "https://cyber.gouv.fr/actualites/g7-renforce-son-engagement-en-faveur-de-la-cybersecurite-tpe-pme/",
+      "https://refrance.fr/anssi-le-g7-cybersecurite-clot-a-paris-la-presidence-francaise-la-cisa-americaine-prend-le-relais-le-1er-janvier/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Le G7 cyber vient de publier une déclaration sur la sécurité des PME. La vraie question : qui, dans votre organisation, surveille les changements silencieux de vos fournisseurs IA en production ? #Cybersécurité #GouvernanceIA",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2134301777868824641",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-19-145506-weekend.png?v=145506"
   }
 ]
