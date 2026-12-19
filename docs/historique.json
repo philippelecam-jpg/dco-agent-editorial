@@ -1,14 +1,5 @@
 [
   {
-    "date": "Dimanche 15 novembre 2026",
-    "timestamp": "2026-11-15T09:25:18.010443",
-    "theme": "Actualité décryptée",
-    "sujet": "ChatGPT Business Hub : OpenAI permet aux entreprises de revendiquer leur fiche dans l'assistant",
-    "post_x": "OpenAI lance les fiches entreprises dans ChatGPT. Un réflexe à avoir, comme Google Business Profile en son temps. Mais avant de revendiquer votre fiche, une question : qu'est-ce que vous allez y mettre ?",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2121897288389849467",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-15-092416-weekend.png?v=092417"
-  },
-  {
     "date": "Lundi 16 novembre 2026",
     "timestamp": "2026-11-16T06:08:58.649186",
     "theme": "L'Entreprise OS",
@@ -415,5 +406,22 @@
     "post_x": "Un agent connecté au SIRH peut lire, préparer et notifier sans toucher une seule donnée. Ce palier intermédiaire existe. La plupart des équipes le sautent.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2133806680840233415",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-18-060848.png?v=060848"
+  },
+  {
+    "date": "Samedi 19 décembre 2026",
+    "timestamp": "2026-12-19T09:26:22.694800",
+    "theme": "Gouvernance et sécurité",
+    "format": "Actualité décryptée",
+    "sujet": "La CNIL pointe des accès trop larges aux données fiscales de 678 000 personnes : ce que cette mise en demeure révèle sur la gestion des droits d'accès dans les PME qui centralisent des données pour un assistant interne",
+    "angle": "Regard de fond avec actualité décryptée. Le 10 décembre 2026, la CNIL a mis en demeure la DGFiP à la suite de deux violations de données concernant 678 000 particuliers et professionnels, en pointant explicitement des accès trop larges sur des bases sensibles. Ce signal est directement transposable à une décision que beaucoup de PME n'ont pas encore prise et qui n'a pas encore été traitée sous cet angle précis dans l'historique. Lorsqu'une organisation centralise des données métier pour alimenter un assistant interne, elle crée souvent une base à droits homogènes, où tous les profils voient tout ce que l'assistant peut restituer. La décision de gouvernance à prendre est celle de la journalisation des accès à cette base, distincte des sujets déjà traités sur la visibilité différenciée et sur le MFA. Il s'agit ici de décider quels événements doivent être journalisés pour permettre d'expliquer, en cas d'incident ou de contrôle, qui a accédé à quelle information via l'assistant, à quelle heure et dans quel contexte. Exemple hypothétique d'une ETI dont l'assistant interne connecté à une base RH et contractuelle ne génère aucun journal d'accès nominatif, rendant impossible toute reconstruction en cas de demande de la CNIL.",
+    "question_metier": "Dans votre organisation, quels événements sont journalisés lorsqu'un collaborateur interroge votre assistant interne sur des données sensibles, et cette trace est-elle suffisante pour répondre à une demande d'explication de la CNIL en cas de contrôle ou d'incident ?",
+    "sources": [
+      "https://laclepublique.fr/national/articles/2026/2026-12-14-cnil-securite-donnees-fiscales/",
+      "https://selectra.info/telecom/actualites/marche/fisc-cnil-2026-mise-en-demeure-donnees-bercy"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "La CNIL vient de mettre en demeure la DGFiP pour des accès trop larges sur 678 000 dossiers fiscaux. Ce signal concerne aussi vos assistants internes. Votre base de connaissance génère-t-elle un journal d'accès nominatif ? Sans lui, impossible de répondre à la CNIL.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2134218746101465548",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-19-092519-weekend.png?v=092520"
   }
 ]
