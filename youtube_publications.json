@@ -145,5 +145,22 @@
       "family": "organisation",
       "fallback": false
     }
+  },
+  {
+    "date": "2026-12-22T18:04:34.420000+00:00",
+    "titre": "Restes de Noël : une appli IA invente vos recettes",
+    "video_id": "p1fcEeF4nWM",
+    "format": "avatar",
+    "playlist": "Agents IA et outils",
+    "playlist_id": "PLSA1kBoe79Mk",
+    "statut": "publié",
+    "accroche": "Le frigo du 26 décembre ressemble toujours au même bazar.",
+    "conclusion": "L'IA comme assistant culinaire de lendemain de fête, c'est peut-être l'usage le plus simple qui soit.",
+    "rachel_look": {
+      "id": "originale",
+      "image": "assets/rachel/originale.png",
+      "family": "outils",
+      "fallback": false
+    }
   }
 ]

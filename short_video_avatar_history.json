@@ -26,7 +26,8 @@
     "https://www.blogdumoderateur.com/gemini-conserver-discussions-plus-longtemps/",
     "https://www.01net.com/actualites/1000-creneaux-24h-pourquoi-voitures-electriques-chinoises-tournent-rond-dans-parkings-nuit.html",
     "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/",
-    "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/"
+    "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+    "https://www.clubic.com/actualite-645556-supercook-que-faire-des-restes-de-noel-sans-retourner-faire-les-courses.html"
   ],
   "scripts": [
     {
@@ -218,6 +219,20 @@
       "video_id": "-HmJRx_Frfk",
       "accroche": "Nvidia fabrique les puces qui font tourner presque toute l'IA mondiale.",
       "conclusion": "Mais déloger Nvidia, ça prendra du temps.",
+      "rachel_look": {
+        "id": "originale",
+        "image": "assets/rachel/originale.png",
+        "family": "outils",
+        "fallback": false
+      }
+    },
+    {
+      "date": "2026-12-22T18:04:35.134069",
+      "source": "actualite",
+      "titre": "Restes de Noël : une appli IA invente vos recettes",
+      "video_id": "p1fcEeF4nWM",
+      "accroche": "Le frigo du 26 décembre ressemble toujours au même bazar.",
+      "conclusion": "L'IA comme assistant culinaire de lendemain de fête, c'est peut-être l'usage le plus simple qui soit.",
       "rachel_look": {
         "id": "originale",
         "image": "assets/rachel/originale.png",
