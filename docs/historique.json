@@ -1,21 +1,5 @@
 [
   {
-    "date": "Mardi 17 novembre 2026",
-    "timestamp": "2026-11-17T14:52:06.492840",
-    "theme": "ROI et déploiement",
-    "sujet": "57 % des dirigeants de PME-ETI n'ont pas de stratégie IA formalisée : ce que ce chiffre révèle sur la qualité des pilotes en cours",
-    "angle": "Le paradoxe Bpifrance Le Lab — quand un dirigeant perçoit l'IA comme un enjeu de survie mais n'a pas défini de critères de succès, comment distingue-t-il du temps réellement libéré d'un temps simplement déplacé dans ses équipes ?",
-    "question_metier": "Comment mesurer, avant de généraliser un pilote, si le gain de temps constaté est structurel ou simplement reporté sur d'autres tâches non visibles ?",
-    "sources": [
-      "https://lelab.bpifrance.fr/storage/sites/31/2026/01/IA-dans-les-PME-et-ETI-Francaises-Revolution-Tranquille.pdf",
-      "https://www.digitalgagnant.fr/adoption-ia-par-pme-francaises-2025-2026/"
-    ],
-    "statut": "publié sur X",
-    "post_x": "57 % des dirigeants de PME-ETI n'ont pas de stratégie IA formalisée. Sans critères définis, comment savoir si le temps gagné est réel ou simplement déplacé dans les équipes ?",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2122704123946832094",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-17-145112.png?v=145112"
-  },
-  {
     "date": "Mercredi 18 novembre 2026",
     "timestamp": "2026-11-18T06:09:15.245500",
     "theme": "Agents et automatisation",
@@ -438,5 +422,20 @@
     "post_x": "Le baromètre Atlan mesure un gain médian de 1,60× l'investissement sur 200+ projets IA en PME. Chiffre rassurant. Mais combien de ces projets avaient une baseline documentée avant de démarrer ? Sans référence initiale, le gain mesuré est une impression.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2134667118406963681",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-20-150639-weekend.png?v=150639"
+  },
+  {
+    "date": "Mercredi 23 décembre 2026",
+    "timestamp": "2026-12-23T06:10:04.215071",
+    "theme": "Données et connaissance",
+    "sujet": "Maturité data comme prérequis à la valeur IA : ce que le constat Bpifrance révèle sur la qualité des données qui alimentent vos assistants internes",
+    "angle": "Regard de fond avec actualité décryptée. Le baromètre Bpifrance Le Lab (mise à jour août 2026) indique que les entreprises qui exploitent leurs données sont 2,5 fois plus susceptibles de franchir le pas vers l'IA, et que seuls 32 % des PME et ETI utilisent effectivement l'IA malgré 43 % qui déclarent avoir adopté une stratégie. Ce décalage entre stratégie déclarée et usage réel pointe une lacune que peu de dirigeants formulent précisément : la qualité des données disponibles en interne conditionne directement la fiabilité de ce que restitue un assistant. L'angle traite d'une décision concrète de gouvernance de la qualité des données, distincte des sujets déjà traités sur la fraîcheur des sources, les documents contradictoires et la traçabilité des chiffres financiers : il s'agit ici de décider qui évalue, avant tout déploiement d'assistant interne, si les données sources sont suffisamment structurées, complètes et cohérentes pour produire des restitutions fiables. Exemple hypothétique d'une ETI industrielle dont l'assistant interne connecté à la base produits restitue des références obsolètes, non parce que la source n'a pas été mise à jour, mais parce que la base elle-même contient des doublons et des champs vides jamais traités avant l'indexation.",
+    "question_metier": "Dans votre organisation, qui est responsable d'évaluer la qualité des données sources avant de les indexer dans un assistant interne, et quel niveau de complétude et de cohérence doit être atteint pour que les restitutions de l'assistant soient utilisables en production sans vérification systématique ?",
+    "sources": [
+      "https://www.cidfp.fr/intelligence-artificielle-en-entreprise-pourquoi-les-pme-francaises-peinent-elles-encore-a-passer-a-laction-en-2026/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "43 % des PME ont une stratégie IA. Seules 32 % utilisent l'IA. L'écart ne tient pas aux outils. Il tient à la qualité des données qu'on leur donne à traiter.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2135618625847337226",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-23-060849.png?v=060850"
   }
 ]
