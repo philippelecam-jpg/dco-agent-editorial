@@ -1,18 +1,5 @@
 [
   {
-    "date": "Mercredi 18 novembre 2026",
-    "timestamp": "2026-11-18T06:09:15.245500",
-    "theme": "Agents et automatisation",
-    "sujet": "ChatGPT Wallet permet aux agents IA d'acheter à votre place : où placer le seuil de validation humaine dans une PME ?",
-    "angle": "L'annonce de ChatGPT Wallet (14 novembre 2026) rend concret un scénario jusqu'ici théorique : un agent peut déclencher une dépense réelle dans votre nom. L'angle traite de la décision de seuil dans une PME ou ETI, qui doit fixer à quel montant ou à quel type d'achat l'agent doit s'arrêter et demander une validation humaine, comment ce seuil est documenté dans la politique achats, et qui en est responsable.",
-    "question_metier": "À partir de quel montant ou de quel type d'engagement un agent IA connecté à vos outils achats doit-il interrompre son action et demander une validation explicite, et qui dans l'organisation est légitime pour fixer cette limite ?",
-    "sources": [],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "ChatGPT Wallet peut acheter à votre place. La vraie question n'est pas technique : c'est qui dans votre organisation décide du seuil d'engagement, et est-ce que c'est écrit quelque part ?",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2122934972747014198",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-18-060831.png?v=060831"
-  },
-  {
     "date": "Jeudi 19 novembre 2026",
     "timestamp": "2026-11-19T06:09:27.068689",
     "theme": "Agents et automatisation",
@@ -437,5 +424,21 @@
     "post_x": "43 % des PME ont une stratégie IA. Seules 32 % utilisent l'IA. L'écart ne tient pas aux outils. Il tient à la qualité des données qu'on leur donne à traiter.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2135618625847337226",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-23-060849.png?v=060850"
+  },
+  {
+    "date": "Jeudi 24 décembre 2026",
+    "timestamp": "2026-12-24T06:10:01.987245",
+    "theme": "ROI et déploiement",
+    "sujet": "40 % des TPE-PME utilisent l'IA mais 9 % seulement automatisent des tâches : ce que cet écart révèle sur le coût réel des usages qui restent en surface",
+    "angle": "Méthode Cartographier, Éliciter, Codifier. Le baromètre France Num 2026 (2 octobre 2026, 9 655 entreprises interrogées) indique que 40 % des TPE-PME utilisent une solution IA, mais que seuls 9 % ont recours à l'automatisation de tâches. Les usages dominants restent la génération de texte (34 %) et les chatbots (24 %). Ce décalage n'est pas un problème de maturité technologique. Il signale que la majorité des PME utilisent l'IA comme un outil d'assistance ponctuelle, sans avoir mesuré le coût du temps consacré aux tâches répétitives qu'elles auraient pu automatiser. L'angle traite de la décision de mesure préalable que cela impose, distincte des sujets déjà traités sur la baseline avant déploiement et les outils gratuits sans journal d'utilisation : il s'agit ici de décider comment distinguer, dans les usages en cours, ceux qui libèrent réellement du temps de ceux qui déplacent simplement une friction sans réduire la charge globale. Exemple hypothétique d'une ETI de services dont les équipes utilisent quotidiennement un assistant de rédaction depuis huit mois, sans que personne n'ait mesuré si le temps de relecture et de correction des sorties dépasse ou non le temps initialement consacré à la rédaction directe.",
+    "question_metier": "Dans votre organisation, pour chaque usage IA en cours, avez-vous mesuré si le temps de contrôle et de correction des sorties est inférieur au temps de la tâche initiale, et qui est responsable de produire cette comparaison avant de décider si l'usage mérite d'être maintenu ou approfondi ?",
+    "sources": [
+      "https://presse.economie.gouv.fr/?p=184420",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "40 % des TPE-PME utilisent l'IA. 9 % automatisent des tâches. L'écart ne mesure pas un retard technologique. Il mesure le coût invisible d'usages qui déplacent la friction sans réduire la charge.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2135981045359239599",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-24-060857.png?v=060857"
   }
 ]
