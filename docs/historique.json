@@ -1,18 +1,5 @@
 [
   {
-    "date": "Jeudi 19 novembre 2026",
-    "timestamp": "2026-11-19T06:09:27.068689",
-    "theme": "Agents et automatisation",
-    "sujet": "Quand un agent a accompli deux actions sur trois : comment reprendre la main sans tout défaire",
-    "angle": "Le cas concret d'une interruption en cours de chaîne. Un agent chargé de traiter une commande fournisseur a envoyé la demande de prix et réservé le créneau de livraison, mais s'est arrêté avant de mettre à jour le stock prévisionnel. L'angle traite de la décision opérationnelle qui s'impose au responsable : valider les deux premières actions, les annuler, ou reprendre à mi-chemin. Comment l'organisation sait-elle que l'agent s'est arrêté, à quel moment, et qui est en charge de décider la suite ? L'exemple est hypothétique, posé comme question de fond sur l'observabilité et les points de reprise dans un enchaînement multi-outils.",
-    "question_metier": "Lorsqu'un agent automatisé s'interrompt après avoir partiellement exécuté une séquence d'actions, qui dans l'organisation détecte l'arrêt, évalue l'état du dossier et décide de la suite sans provoquer d'incohérence entre les systèmes concernés ?",
-    "sources": [],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "Un agent s'arrête à mi-chemin. La commande est envoyée, le créneau réservé, le stock non mis à jour. Qui le détecte ? Qui décide de la suite ? Ce n'est pas un problème technique. C'est un problème de gouvernance.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2123297367940014131",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-19-060833.png?v=060833"
-  },
-  {
     "date": "Dimanche 22 novembre 2026",
     "timestamp": "2026-11-22T09:25:25.502298",
     "theme": "Fournisseurs et résilience",
@@ -440,5 +427,18 @@
     "post_x": "40 % des TPE-PME utilisent l'IA. 9 % automatisent des tâches. L'écart ne mesure pas un retard technologique. Il mesure le coût invisible d'usages qui déplacent la friction sans réduire la charge.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2135981045359239599",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-24-060857.png?v=060857"
+  },
+  {
+    "date": "Vendredi 25 décembre 2026",
+    "timestamp": "2026-12-25T06:10:24.327331",
+    "theme": "Fournisseurs et résilience",
+    "sujet": "58 % des dirigeants voient l'IA comme un enjeu de survie mais 57 % n'ont pas de stratégie : ce que ce paradoxe révèle sur la gestion des dépendances SaaS déjà installées",
+    "angle": "Regard de fond. Le baromètre Bpifrance Le Lab indique que 58 % des dirigeants de PME et ETI voient dans l'IA un enjeu de survie à moyen terme, mais que 57 % n'ont pas encore de stratégie IA. Ce paradoxe crée une situation concrète que peu de dirigeants ont formalisée : des services IA externes sont déjà en production dans leurs organisations, sans que personne n'ait cartographié ce que l'organisation a réellement confié à ces fournisseurs, ni ce qu'il faudrait savoir exporter si l'un d'eux changeait de modèle ou devenait inaccessible. L'angle traite de la décision de réversibilité pour les fournisseurs de recherche documentaire ou de synthèse, distincte des sujets déjà traités sur la continuité en cas d'indisponibilité et sur la surveillance des changements contractuels : il s'agit ici de décider, avant tout incident, quelles données, quels paramètres et quelles règles métier doivent être exportables dans un délai acceptable pour ne pas perdre une fonction critique. Exemple hypothétique d'une ETI de conseil juridique dont le fournisseur de recherche documentaire IA annonce une hausse tarifaire de 40 % en novembre 2026, et dont le DSI réalise à cette occasion que les indexes thématiques construits sur dix-huit mois ne sont ni exportables ni reproductibles ailleurs sans plusieurs semaines de reconstruction.",
+    "question_metier": "Pour chaque fournisseur IA en production dans votre organisation, que faut-il savoir exporter avant de changer de fournisseur de recherche documentaire, et qui est responsable de vérifier aujourd'hui que cette exportation est techniquement possible et documentée ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "58 % des dirigeants voient l'IA comme un enjeu de survie. 57 % n'ont pas de stratégie. Pendant ce temps, leurs fournisseurs IA accumulent 18 mois de connaissance métier non exportable.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2136343526527193484",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-25-060919.png?v=060919"
   }
 ]
