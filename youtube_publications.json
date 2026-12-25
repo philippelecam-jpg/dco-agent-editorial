@@ -162,5 +162,22 @@
       "family": "outils",
       "fallback": false
     }
+  },
+  {
+    "date": "2026-12-25T10:21:21.418618+00:00",
+    "titre": "IA et transmission : qui choisit ce qu'on garde ?",
+    "video_id": "Y61FOooJZbo",
+    "format": "prospective",
+    "playlist": "Prospective : et si… ?",
+    "playlist_id": "PLNV2Bb7Vod40",
+    "statut": "publié",
+    "accroche": "TikTok optimise ce qu'un enfant de douze ans voit en premier.",
+    "conclusion": "Ce qui ne se mesure pas finit par ne plus se transmettre.",
+    "rachel_look": {
+      "id": "formation",
+      "image": "assets/rachel/formation.png",
+      "family": "formation",
+      "fallback": false
+    }
   }
 ]

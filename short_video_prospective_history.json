@@ -1,5 +1,5 @@
 {
-  "last_theme_index": 4,
+  "last_theme_index": 5,
   "angles_par_theme": {
     "Travail": [
       "L'organisation du travail face aux reconfigurations technologiques et managériales",
@@ -28,7 +28,8 @@
     ],
     "Éducation et transmission": [
       "L'évolution des institutions scolaires face aux nouvelles formes d'apprentissage décentralisé et continu",
-      "Quel rôle l'éducation jouera-t-elle dans la reproduction ou la rupture des inégalités sociales à l'horizon 2050 ?"
+      "Quel rôle l'éducation jouera-t-elle dans la reproduction ou la rupture des inégalités sociales à l'horizon 2050 ?",
+      "Quelles valeurs, normes et récits collectifs une société choisit-elle de transmettre — ou de laisser mourir — dans un monde fragmenté ?"
     ]
   },
   "scripts": [
@@ -172,6 +173,21 @@
         "id": "bureau",
         "image": "assets/rachel/bureau.png",
         "family": "organisation",
+        "fallback": false
+      }
+    },
+    {
+      "date": "2026-12-25T10:21:22.300609",
+      "theme": "Éducation et transmission",
+      "angle": "Quelles valeurs, normes et récits collectifs une société choisit-elle de transmettre — ou de laisser mourir — dans un monde fragmenté ?",
+      "titre": "IA et transmission : qui choisit ce qu'on garde ?",
+      "video_id": "Y61FOooJZbo",
+      "accroche": "TikTok optimise ce qu'un enfant de douze ans voit en premier.",
+      "conclusion": "Ce qui ne se mesure pas finit par ne plus se transmettre.",
+      "rachel_look": {
+        "id": "formation",
+        "image": "assets/rachel/formation.png",
+        "family": "formation",
         "fallback": false
       }
     }
