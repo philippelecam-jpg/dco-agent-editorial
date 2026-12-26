@@ -1,20 +1,6 @@
 [
   {
     "date": "Dimanche 22 novembre 2026",
-    "timestamp": "2026-11-22T09:25:25.502298",
-    "theme": "Fournisseurs et résilience",
-    "format": "Regard de fond",
-    "sujet": "Quand 40 % des TPE-PME déclarent utiliser une solution IA : ce que personne ne leur demande sur la continuité si ce service tombe",
-    "angle": "Regard de fond. La progression de l'adoption (40 % des TPE-PME selon France Num 2026, 53 % chez les PME) masque une question rarement posée : ces organisations ont-elles identifié quelles fonctions reposent désormais sur un service IA externe, et ce qu'elles feraient si ce service devenait indisponible ? L'angle part de cette dépendance silencieuse pour traiter une décision concrète de résilience : cartographier les fonctions métier qui s'appuient sur un fournisseur IA, distinguer celles qui peuvent fonctionner en mode dégradé de celles qui s'arrêtent, et décider lesquelles doivent conserver un mode de secours documenté. Exemple hypothétique d'un service client PME dont la moitié des réponses aux demandes standard transite par un assistant externe, sans procédure de bascule définie.",
-    "question_metier": "Quelles fonctions de votre organisation reposent aujourd'hui sur un fournisseur IA externe, et lesquelles doivent disposer d'un mode de fonctionnement de secours si ce service est indisponible ?",
-    "sources": [],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "40 % des TPE-PME utilisent une solution IA. Combien ont identifié ce qui s'arrête si ce service tombe demain ? La dépendance est silencieuse. La question, elle, est concrète.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2124434041269063790",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-22-092434-weekend.png?v=092435"
-  },
-  {
-    "date": "Dimanche 22 novembre 2026",
     "timestamp": "2026-11-22T16:57:39.198670",
     "theme": "ROI et déploiement",
     "format": "Regard de fond",
@@ -440,5 +426,22 @@
     "post_x": "58 % des dirigeants voient l'IA comme un enjeu de survie. 57 % n'ont pas de stratégie. Pendant ce temps, leurs fournisseurs IA accumulent 18 mois de connaissance métier non exportable.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2136343526527193484",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-25-060919.png?v=060919"
+  },
+  {
+    "date": "Samedi 26 décembre 2026",
+    "timestamp": "2026-12-26T09:26:29.534037",
+    "theme": "Gouvernance et sécurité",
+    "format": "Actualité décryptée",
+    "sujet": "Alerte conjointe de cinq services de l'État sur les cyberattaques assistées par IA : ce que la note ANSSI du 21 décembre 2026 impose de vérifier sur vos usages IA en production avant la fin d'année",
+    "angle": "Regard de fond avec actualité décryptée. Le 21 décembre 2026, cinq services de l'État ont publié une note conjointe (CERTFR-2026-CTI-011) signalant une hausse des piratages de masse facilités par l'IA. Ce signal dépasse la question de la cybersécurité générale. Il crée une décision concrète pour tout dirigeant de PME ou ETI qui a des usages IA en production : les connecteurs, comptes de service et API ouverts pour alimenter un assistant interne ou un agent constituent des points d'entrée que la note vise directement. La question n'est pas de savoir si l'ANSSI a raison d'alerter, mais de décider qui, dans l'organisation, est responsable de journaliser les événements liés à ces points d'accès et de vérifier, avant la fin d'année, que chacun est couvert par le dispositif de protection existant. Cet angle est distinct des sujets déjà traités sur la remise en service après incident et sur les droits d'accès aux bases d'alimentation. Il porte ici sur la décision de journalisation préventive déclenchée par une alerte externe documentée, et sur la désignation d'un responsable pour y répondre dans un délai défini. Exemple hypothétique d'une ETI industrielle dont le DSI prend connaissance de la note ANSSI dix jours après sa publication, sans avoir de liste à jour des points d'accès ouverts par ses usages IA en production.",
+    "question_metier": "Lorsqu'une alerte de l'ANSSI signale une menace active sur les systèmes connectés, qui dans votre organisation est responsable de vérifier que les points d'accès ouverts par vos usages IA en production sont journalisés et couverts, et dans quel délai cette vérification doit-elle être réalisée ?",
+    "sources": [
+      "https://www.dpo-partage.fr/alerte-anssi-ia-c4-isoler-systemes-internet-rgpd/",
+      "https://newsia.fr/news/cyberattaques-ia-alerte-anssi-mesures-decembre-2026"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Note CERTFR-2026-CTI-011 du 21/12 : cinq services de l'État signalent une hausse des piratages de masse par IA. Vos connecteurs et API ouverts pour vos usages IA sont des points d'entrée visés. Qui dans votre organisation vérifie qu'ils sont journalisés, et avant quelle date ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2136755484531040258",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-26-092504-weekend.png?v=092504"
   }
 ]
