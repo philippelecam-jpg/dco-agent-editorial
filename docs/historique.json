@@ -1,19 +1,5 @@
 [
   {
-    "date": "Dimanche 22 novembre 2026",
-    "timestamp": "2026-11-22T16:57:39.198670",
-    "theme": "ROI et déploiement",
-    "format": "Regard de fond",
-    "sujet": "65 % des DAF peinent à relier l'IA à des résultats métier précis : ce que ce chiffre révèle sur la qualité des mesures en place avant le déploiement",
-    "angle": "Regard de fond. L'étude Esker Global Finance AI Trust Index (septembre 2026) indique que 65 % des DAF interrogés déclarent ne pas réussir à relier leurs usages IA à des résultats métier précis. Ce chiffre n'est pas un problème de communication. Il révèle une lacune de méthode en amont : l'organisation n'a pas mesuré le coût des exceptions, le temps réel consacré aux tâches ciblées, ni le volume d'erreurs avant de déployer. L'angle traite de la décision de mesure préalable, souvent perçue comme un frein au lancement, mais qui conditionne la capacité à justifier un passage à l'échelle. Exemple hypothétique d'un DAF d'ETI qui, six mois après le déploiement d'un automatisme de rapprochement bancaire, ne peut ni confirmer ni infirmer le gain annoncé faute de référence initiale documentée.",
-    "question_metier": "Quelles mesures votre organisation doit-elle réaliser avant de déployer un automatisme IA pour être en mesure, six mois plus tard, de démontrer ou d'infirmer le gain réel sans s'appuyer sur des impressions déclaratives ?",
-    "sources": [],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "65 % des DAF ne savent pas si leur IA fonctionne vraiment.\n\nPas un problème de communication. Un problème de méthode : personne n'a mesuré avant de déployer.\n\nSans référence initiale, il n'y a rien à comparer. Juste des impressions.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2124547852860899630",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-22-165650-weekend.png?v=165650"
-  },
-  {
     "date": "Lundi 23 novembre 2026",
     "timestamp": "2026-11-23T06:09:22.110394",
     "theme": "Usages métier",
@@ -443,5 +429,21 @@
     "post_x": "Note CERTFR-2026-CTI-011 du 21/12 : cinq services de l'État signalent une hausse des piratages de masse par IA. Vos connecteurs et API ouverts pour vos usages IA sont des points d'entrée visés. Qui dans votre organisation vérifie qu'ils sont journalisés, et avant quelle date ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2136755484531040258",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-26-092504-weekend.png?v=092504"
+  },
+  {
+    "date": "Samedi 26 décembre 2026",
+    "timestamp": "2026-12-26T15:35:37.556792",
+    "theme": "Données et connaissance",
+    "format": "Actualité décryptée",
+    "sujet": "PANAME, l'outil CNIL-Inria-ANSSI pour auditer la confidentialité des modèles IA : ce que sa publication révèle sur ce que les PME n'ont encore jamais vérifié sur leurs modèles en production",
+    "angle": "Regard de fond avec actualité décryptée. Le 7 décembre 2026, la CNIL, Inria, le PEReN et l'ANSSI ont annoncé la publication de PANAME, un outil open source permettant d'évaluer si un modèle IA traite ou non des données personnelles. Cet outil est gratuit et documenté. Pour un DSI ou un DRH de PME, sa publication pose une question de gouvernance de la connaissance que peu ont encore formalisée : quels modèles IA utilisés en production dans leur organisation ont fait l'objet d'une évaluation de confidentialité, sur quelle base, et qui est responsable de déclencher cette évaluation lorsqu'un nouveau modèle est déployé ou qu'un modèle existant est mis à jour par son fournisseur ? Cet angle est distinct des sujets déjà traités sur les droits d'accès différenciés et sur la traçabilité des chiffres financiers. Il porte ici sur la décision d'audit de confidentialité du modèle lui-même, distincte de l'audit des données qui l'alimentent. Exemple hypothétique d'une ETI de services dont le DRH a déployé un assistant de synthèse d'entretiens annuels sans avoir vérifié si le modèle sous-jacent, fourni par un tiers, traite les données salariales dans son processus d'inférence ou les conserve à des fins d'amélioration du modèle.",
+    "question_metier": "Pour chaque modèle IA utilisé en production dans votre organisation, qui est responsable de vérifier s'il traite des données personnelles dans son fonctionnement, et cette vérification a-t-elle été réalisée au moment du déploiement ou confiée sans examen au fournisseur ?",
+    "sources": [
+      "https://www.cnil.fr/fr/intelligence-artificielle"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "La CNIL, Inria et l'ANSSI viennent de publier PANAME : un outil gratuit pour savoir si un modèle IA traite des données personnelles. La vraie question : dans votre organisation, qui déclenche cet audit ? Et quand ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2136848390524998073",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-26-153425-weekend.png?v=153426"
   }
 ]
