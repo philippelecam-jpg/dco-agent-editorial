@@ -1,22 +1,5 @@
 [
   {
-    "date": "Mardi 24 novembre 2026",
-    "timestamp": "2026-11-24T06:09:25.247107",
-    "theme": "Gouvernance et sécurité",
-    "sujet": "IA générative et RGPD : ce que la CNIL attend concrètement de votre PME en 2026",
-    "angle": "Terrain et missions clients. La CNIL a précisé ses positions en 2025 et inscrit l'IA générative dans son programme de contrôles 2026. L'angle part d'une situation concrète : un responsable RH d'une PME utilise un LLM tiers pour préparer des synthèses d'entretiens annuels. Il ignore qu'il est, aux yeux de la CNIL, responsable du traitement, et non le fournisseur du modèle. La décision métier traitée est celle du DSI ou du DG qui doit décider quels usages intègrent des données personnelles, quels documents de base sont requis (base légale, registre, contrat de sous-traitance), et qui dans l'organisation valide ces choix avant le déploiement. Exemple hypothétique d'une ETI de services qui découvre, lors d'un audit préparatoire, que quatre usages IA en production n'ont jamais fait l'objet d'une analyse de traitement.",
-    "question_metier": "Quels usages IA en production dans votre organisation impliquent des données personnelles, et qui est désigné pour vérifier que chacun dispose d'une base légale documentée avant que la CNIL ne frappe à votre porte ?",
-    "sources": [
-      "https://itsocial.fr/cybersecurite/cybersecurite-actualites/conformite-ia-les-chantiers-que-la-cnil-inscrit-au-programme-de-ses-controles-2026/",
-      "https://proactiveacademy.fr/blog/ia/cnil-ia/",
-      "https://www.ringover.fr/blog/ia-rgpd"
-    ],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "Utiliser ChatGPT pour synthétiser des entretiens annuels : vous êtes responsable du traitement, pas OpenAI. La CNIL a inscrit l'IA générative dans ses contrôles 2026. Avez-vous une base légale documentée pour chaque usage en production ?",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2125109339807703352",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-24-060840.png?v=060840"
-  },
-  {
     "date": "Mercredi 25 novembre 2026",
     "timestamp": "2026-11-25T06:09:37.029135",
     "theme": "Usages métier",
@@ -446,5 +429,23 @@
     "post_x": "Le C4 signale des failles exploitées en moins de 12h. Dans votre organisation, qui est habilité à couper un usage IA en production le vendredi soir ? Et sur quelle preuve remet-on le service en route ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2137117776233758898",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-27-092452-weekend.png?v=092452"
+  },
+  {
+    "date": "Dimanche 27 décembre 2026",
+    "timestamp": "2026-12-27T15:57:12.097767",
+    "theme": "ROI et déploiement",
+    "format": "Regard de fond",
+    "sujet": "Banque de France, Bpifrance, INSEE : trois mesures d'adoption de l'IA qui divergent de 18 à 67 %, et ce que cet écart révèle sur la capacité des PME à mesurer leur propre qualité de service avant de passer à l'échelle",
+    "angle": "Regard de fond. Les trois études françaises de référence disponibles en 2026 donnent des taux d'adoption radicalement différents selon le périmètre retenu : 18 % pour l'INSEE, 32 % pour Bpifrance Le Lab, 67 % pour la Banque de France sur l'IA générative. Ce n'est pas un problème statistique. C'est un signal sur la difficulté, pour toute organisation, à définir ce qu'elle mesure avant de décider si un usage est en production ou non. Ce sujet de fond est distinct des angles déjà traités sur la dispersion des taux d'adoption (angle gouvernance de la connaissance interne, publié le 29 novembre 2026) et sur la baseline avant déploiement (angle ROI, publié le 20 décembre). Il porte ici sur une décision que beaucoup de responsables de pilotes n'ont pas encore prise : avant de généraliser un usage, comment définir un indicateur de qualité de service qui ne dépende pas de la définition retenue pour l'outil lui-même, mais du résultat produit pour le métier ? Sans cette définition préalable, le passage à l'échelle repose sur une impression de réussite, pas sur un seuil documenté. Exemple hypothétique d'une ETI dont le DAF décide d'étendre un automatisme de traitement de factures à l'ensemble des entités du groupe, sur la base d'un taux de traitement de 80 %, sans avoir défini si ce taux mesure les factures traitées sans erreur, sans retouche humaine, ou simplement ingérées par le système.",
+    "question_metier": "Dans votre organisation, qui est responsable de définir, avant tout passage à l'échelle, ce que mesure précisément l'indicateur de qualité retenu pour un automatisme, et cette définition est-elle posée avant le pilote ou reconstruite après coup pour justifier la généralisation ?",
+    "sources": [
+      "https://www.digitalgagnant.fr/adoption-ia-par-pme-francaises-2025-2026/",
+      "https://blog.laccelerateuria.com/statistiques-intelligence-artificielle",
+      "https://bigmedia.bpifrance.fr/nos-dossiers/intelligence-artificielle-en-entreprise-definition-enjeux-et-perspectives"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "INSEE : 18 %. Bpifrance : 32 %. Banque de France : 67 %. Trois études sérieuses, trois taux radicalement différents. Ce n'est pas un problème de stats. C'est un signal : personne ne mesure la même chose. Dans votre organisation, qu'est-ce que \"en production\" veut dire, exactement ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2137216204762935563",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-27-155610-weekend.png?v=155610"
   }
 ]
