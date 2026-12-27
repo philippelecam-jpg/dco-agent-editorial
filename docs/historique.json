@@ -1,18 +1,5 @@
 [
   {
-    "date": "Lundi 23 novembre 2026",
-    "timestamp": "2026-11-23T06:09:22.110394",
-    "theme": "Usages métier",
-    "sujet": "Devis préparé par IA : à quel moment les hypothèses de prix deviennent-elles invisibles ?",
-    "angle": "Terrain et missions clients. Un commercial prépare un devis avec un assistant IA : l'outil assemble les lignes, propose des remises cohérentes avec l'historique et génère un document présentable en quelques minutes. Le problème surgit deux semaines plus tard, quand le prix d'un composant a bougé ou qu'une condition tarifaire fournisseur a changé. Personne ne sait plus quelles hypothèses ont servi de base, ni si elles ont été vérifiées avant envoi. L'angle traite de la décision concrète que doit prendre le responsable commercial : à quelle étape du processus de devis les hypothèses de prix doivent-elles être rendues explicites, qui les valide, et comment l'organisation s'assure que l'assistant n'a pas utilisé une donnée périmée. Exemple hypothétique d'une PME de services techniques dont les devis IA incorporent des tarifs fournisseurs mis à jour trimestriellement, sans que le commercial sache quelle version a été utilisée.",
-    "question_metier": "À quel moment du processus de préparation d'un devis assisté par IA votre organisation doit-elle rendre visibles les hypothèses de prix utilisées, et qui est responsable de leur validation avant envoi au client ?",
-    "sources": [],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "Un devis généré par IA en 3 minutes. Deux semaines plus tard, personne ne sait quels tarifs fournisseurs ont été utilisés ni s'ils étaient à jour. Le problème n'est pas l'outil. C'est l'hypothèse invisible.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2124746940868931791",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-23-060838.png?v=060838"
-  },
-  {
     "date": "Mardi 24 novembre 2026",
     "timestamp": "2026-11-24T06:09:25.247107",
     "theme": "Gouvernance et sécurité",
@@ -445,5 +432,19 @@
     "post_x": "La CNIL, Inria et l'ANSSI viennent de publier PANAME : un outil gratuit pour savoir si un modèle IA traite des données personnelles. La vraie question : dans votre organisation, qui déclenche cet audit ? Et quand ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2136848390524998073",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-26-153425-weekend.png?v=153426"
+  },
+  {
+    "date": "Dimanche 27 décembre 2026",
+    "timestamp": "2026-12-27T09:26:03.459991",
+    "theme": "Gouvernance et sécurité",
+    "format": "Regard de fond",
+    "sujet": "Alerte C4 du 21 décembre 2026 sur les cyberattaques pilotées par IA : qui dans votre organisation est habilité à décider une coupure réseau sur un usage IA en production, et sur quelle preuve",
+    "angle": "Regard de fond avec actualité décryptée. Le 21 décembre 2026, le C4 (ANSSI, COMCYBER, DGA, DGSE, DGSI) a publié la note CERTFR-2026-CTI-011 signalant une hausse des cyberattaques pilotées par IA, avec un délai d'exploitation des failles désormais inférieur à douze heures. La première recommandation de la note porte sur la capacité à isoler sans délai tout système d'information d'Internet. Ce post du 26 décembre a déjà traité la journalisation préventive déclenchée par cette alerte. L'angle proposé ici est distinct : il porte sur la décision de désignation préalable d'un responsable de la coupure, distincte de la journalisation. La note implique une décision concrète de gouvernance que peu de PME ont formalisée : qui, dans l'organisation, est habilité à décider d'isoler un usage IA en production (un agent, un connecteur, un assistant connecté à un outil RH ou financier), y compris la nuit ou le week-end, sur quelle alerte cette décision est déclenchée, et quelle preuve permet ensuite de remettre le service en production sans reproduire la faille. Exemple hypothétique d'une ETI industrielle dont le DSI apprend le lundi matin qu'une faille signalée le vendredi soir a été exploitée via le connecteur de son assistant de maintenance, sans qu'aucune procédure de coupure n'ait été désignée ni testée au préalable.",
+    "question_metier": "Dans votre organisation, qui est habilité à décider d'isoler un usage IA en production si une alerte de sécurité signale une exploitation active, sur quelle preuve cette décision est-elle déclenchée, et cette procédure a-t-elle été désignée et testée avant tout incident ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Le C4 signale des failles exploitées en moins de 12h. Dans votre organisation, qui est habilité à couper un usage IA en production le vendredi soir ? Et sur quelle preuve remet-on le service en route ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2137117776233758898",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-27-092452-weekend.png?v=092452"
   }
 ]
