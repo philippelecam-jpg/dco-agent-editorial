@@ -1,18 +1,5 @@
 [
   {
-    "date": "Mercredi 25 novembre 2026",
-    "timestamp": "2026-11-25T06:09:37.029135",
-    "theme": "Usages métier",
-    "sujet": "Réclamations client traitées par assistant IA : où placer la ligne entre réponse automatique et escalade humaine",
-    "angle": "Terrain et missions clients. Un responsable service client d'une PME de distribution configure un assistant pour traiter les demandes entrantes. Il découvre rapidement que certaines réclamations, en apparence simples, cachent un litige commercial ou une situation client à risque que l'assistant traite comme une demande standard. La décision concrète à prendre est la suivante : quelles catégories de réclamations l'assistant peut-il clore sans intervention humaine, lesquelles doivent systématiquement remonter, et sur quel critère la distinction est-elle codifiée. L'angle traite du moment de conception de ces règles, qui les pose, qui les valide avec le responsable métier, et comment l'organisation détecte les cas où l'assistant a mal classé une demande. Exemple hypothétique d'une ETI de services B2B dont l'assistant traite 70 % des tickets entrants mais génère un taux de réouverture anormalement élevé sur les réclamations de clients grands comptes, sans que personne n'ait défini de règle d'exclusion pour ce segment.",
-    "question_metier": "Quelles demandes au service client votre assistant IA peut-il clore sans escalade, et qui dans l'organisation est légitime pour définir et réviser ces règles de classification avant qu'un client important ne reçoive une réponse inadaptée ?",
-    "sources": [],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "Un assistant IA qui clôt des réclamations sans règle d'exclusion, c'est un commercial grand compte qui reçoit la même réponse qu'un client anonyme. La classification se conçoit avant le déploiement, pas après le premier litige.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2125471777317114120",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-25-060851.png?v=060852"
-  },
-  {
     "date": "Jeudi 26 novembre 2026",
     "timestamp": "2026-11-26T06:09:31.016281",
     "theme": "Gouvernance et sécurité",
@@ -447,5 +434,20 @@
     "post_x": "INSEE : 18 %. Bpifrance : 32 %. Banque de France : 67 %. Trois études sérieuses, trois taux radicalement différents. Ce n'est pas un problème de stats. C'est un signal : personne ne mesure la même chose. Dans votre organisation, qu'est-ce que \"en production\" veut dire, exactement ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2137216204762935563",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-27-155610-weekend.png?v=155610"
+  },
+  {
+    "date": "Lundi 28 décembre 2026",
+    "timestamp": "2026-12-28T06:09:46.662868",
+    "theme": "Gouvernance et sécurité",
+    "sujet": "Sanctions CNIL 2026 : la sécurité domine avec 65 millions d'euros de pénalités. Ce que ce bilan révèle sur les événements que les PME n'ont encore jamais journalisés sur leurs usages IA en production",
+    "angle": "Regard de fond avec actualité décryptée. Le bilan des sanctions CNIL 2026 (source datée de 5 days ago) totalise 65,24 millions d'euros, avec la sécurité comme motif dominant. Pour un DG ou un DSI de PME, ce bilan n'est pas un signal réservé aux grandes organisations. Il crée une décision concrète qui n'a pas encore été traitée sous cet angle précis dans l'historique. Les sujets déjà publiés ont traité la journalisation des points d'accès ouverts par des usages IA (26 décembre), la journalisation des accès à une base RH ou contractuelle (19 décembre) et la désignation d'un responsable de coupure en cas d'incident (27 décembre). L'angle proposé ici porte sur une décision distincte : quels événements liés au fonctionnement d'un assistant interne ou d'un agent doivent être journalisés non pour détecter une attaque, mais pour permettre d'expliquer après coup une erreur de restitution ou une action automatisée non conforme. La question est celle du journal d'explication, pas du journal de sécurité. Exemple hypothétique d'une ETI dont l'assistant interne produit une réponse erronée sur un dossier salarié, sans qu'il soit possible de reconstituer quelle version de quelle source a été interrogée, par quel profil utilisateur, à quelle heure et avec quelle requête.",
+    "question_metier": "Dans votre organisation, quels événements liés au fonctionnement de vos assistants IA internes sont journalisés de façon à permettre d'expliquer une erreur de restitution ou une action automatisée non conforme, et cette trace est-elle conservée dans un format exploitable en cas de contrôle CNIL ?",
+    "sources": [
+      "https://www.dpo-partage.fr/bilan-sanctions-cnil-2026/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "65M€ de sanctions CNIL en 2026. La sécurité domine. Mais le vrai angle PME n'est pas là. C'est le journal d'explication : quand votre assistant IA produit une erreur, pouvez-vous reconstituer ce qui s'est passé ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2137430576013386152",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-28-060852.png?v=060852"
   }
 ]
