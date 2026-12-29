@@ -1,20 +1,5 @@
 [
   {
-    "date": "Jeudi 26 novembre 2026",
-    "timestamp": "2026-11-26T06:09:31.016281",
-    "theme": "Gouvernance et sécurité",
-    "sujet": "MesServicesCyber ANSSI : ce que le lancement de ce parcours révèle sur les angles morts de cybersécurité dans les PME qui déploient l'IA",
-    "angle": "Terrain et missions clients. Le 23 novembre 2026, l'ANSSI a annoncé deux parcours d'accompagnement gratuits sur sa plateforme MesServicesCyber, ouverts aux entreprises y compris aux sous-traitants de la défense, pour organiser leur protection numérique sans attendre la transposition de NIS 2. Le fait est directement actionnable pour un DSI ou un DG de PME. L'angle traite d'une décision concrète souvent omise : quand une organisation déploie un usage IA en production, elle crée de nouveaux points d'entrée (connecteurs, API, comptes de service) qui ne figurent pas dans le périmètre de protection initial. La question n'est pas de savoir si l'ANSSI propose un bon outil, mais de savoir qui, dans l'organisation, est responsable de journaliser les événements liés aux usages IA et de mettre à jour le périmètre de sécurité à chaque nouveau déploiement. Exemple hypothétique d'une ETI industrielle dont le DSI découvre, lors du parcours d'audit, que trois connecteurs IA installés par des équipes métier en dix-huit mois n'ont jamais été déclarés dans le registre des accès.",
-    "question_metier": "Lorsque votre organisation déploie un nouvel usage IA en production, qui est responsable de mettre à jour le périmètre de sécurité, de journaliser les nouveaux points d'accès et de vérifier que ces éléments sont couverts par votre dispositif de protection existant ?",
-    "sources": [
-      "https://armees.com/anssi-messervicescyber-parcours-cybersecurite-nis2/"
-    ],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "Chaque déploiement IA crée de nouveaux points d'entrée dans votre SI. Connecteurs, API, comptes de service. Qui les déclare ? Qui les journalise ? Si la réponse est floue, le périmètre de sécurité ne couvre plus ce que vous croyez.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2125834139148456133",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-26-060845.png?v=060846"
-  },
-  {
     "date": "Samedi 28 novembre 2026",
     "timestamp": "2026-11-28T17:26:06.200705",
     "theme": "Agents et automatisation",
@@ -449,5 +434,20 @@
     "post_x": "65M€ de sanctions CNIL en 2026. La sécurité domine. Mais le vrai angle PME n'est pas là. C'est le journal d'explication : quand votre assistant IA produit une erreur, pouvez-vous reconstituer ce qui s'est passé ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2137430576013386152",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-28-060852.png?v=060852"
+  },
+  {
+    "date": "Mardi 29 décembre 2026",
+    "timestamp": "2026-12-29T06:10:11.658906",
+    "theme": "Agents et automatisation",
+    "sujet": "Environnements agentiques offensifs : ce que l'alerte ANSSI-C4 du 25 décembre 2026 impose de vérifier sur les seuils de validation humaine de vos agents en production",
+    "angle": "Terrain et missions clients. Le 25 décembre 2026, l'ANSSI et le C4 ont publié une note (CERTFR-2026-CTI-011) spécifiquement consacrée aux environnements agentiques offensifs, signalant que des agents IA peuvent désormais être détournés pour enchaîner des actions malveillantes au sein d'un système d'information sans intervention humaine. Ce fait a une conséquence métier directe pour tout responsable opérations ou DSI de PME qui a un agent en production : si un agent peut enchaîner plusieurs actions sans validation intermédiaire, il constitue une surface d'attaque autonome. La décision concrète que cela impose est distincte des angles déjà traités sur la journalisation préventive et la désignation d'un responsable de coupure. Elle porte ici sur le paramétrage des seuils de validation humaine : pour chaque enchaînement d'actions automatisées, à partir de quelle combinaison d'actions (montant, type de données touchées, nombre d'outils impliqués) l'agent doit-il s'interrompre et demander une confirmation avant de continuer ? Exemple hypothétique d'une ETI dont un agent connecté à l'ERP et à la messagerie peut, sans validation intermédiaire, créer un fournisseur, enregistrer un bon de commande et envoyer une confirmation, rendant possible l'exécution complète d'une fraude au fournisseur fantôme sans aucun point d'arrêt humain.",
+    "question_metier": "Pour chaque agent en production dans votre organisation, qui est responsable de définir à partir de quelle combinaison d'actions l'agent doit s'interrompre et demander une validation humaine, et cette règle est-elle codifiée dans les paramètres de l'agent ou laissée à l'appréciation des équipes qui l'ont déployé ?",
+    "sources": [
+      "https://www.linformatique.org/anssi-certfr-2026-cti-011-environnements-agentiques-offensifs-ia/"
+    ],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Un agent connecté à votre ERP et votre messagerie peut créer un fournisseur, enregistrer une commande et envoyer une confirmation sans qu'un humain valide quoi que ce soit. L'ANSSI vient de nommer ce risque.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2137793027162652992",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-29-060907.png?v=060907"
   }
 ]
