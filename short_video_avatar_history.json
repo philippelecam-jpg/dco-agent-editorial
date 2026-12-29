@@ -27,7 +27,8 @@
     "https://www.01net.com/actualites/1000-creneaux-24h-pourquoi-voitures-electriques-chinoises-tournent-rond-dans-parkings-nuit.html",
     "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/",
     "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
-    "https://www.clubic.com/actualite-645556-supercook-que-faire-des-restes-de-noel-sans-retourner-faire-les-courses.html"
+    "https://www.clubic.com/actualite-645556-supercook-que-faire-des-restes-de-noel-sans-retourner-faire-les-courses.html",
+    "https://www.clubic.com/actualite-643666-vous-voulez-transferer-vos-playlists-d-un-service-de-streaming-a-un-autre-sans-repartir-de-zero-c-est-possible.html"
   ],
   "scripts": [
     {
@@ -236,6 +237,20 @@
       "rachel_look": {
         "id": "originale",
         "image": "assets/rachel/originale.png",
+        "family": "outils",
+        "fallback": false
+      }
+    },
+    {
+      "date": "2026-12-29T18:04:46.835302",
+      "source": "actualite",
+      "titre": "SongShift transfère vos playlists entre applis musicales",
+      "video_id": "sgcNmgCXGEs",
+      "accroche": "Passer de Spotify à Apple Music, sur le papier c'est simple.",
+      "conclusion": "Elle disparaît.",
+      "rachel_look": {
+        "id": "bureau",
+        "image": "assets/rachel/bureau.png",
         "family": "outils",
         "fallback": false
       }

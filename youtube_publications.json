@@ -179,5 +179,22 @@
       "family": "formation",
       "fallback": false
     }
+  },
+  {
+    "date": "2026-12-29T18:04:46.020359+00:00",
+    "titre": "SongShift transfère vos playlists entre applis musicales",
+    "video_id": "sgcNmgCXGEs",
+    "format": "avatar",
+    "playlist": "Agents IA et outils",
+    "playlist_id": "PLSA1kBoe79Mk",
+    "statut": "publié",
+    "accroche": "Passer de Spotify à Apple Music, sur le papier c'est simple.",
+    "conclusion": "Elle disparaît.",
+    "rachel_look": {
+      "id": "bureau",
+      "image": "assets/rachel/bureau.png",
+      "family": "outils",
+      "fallback": false
+    }
   }
 ]
