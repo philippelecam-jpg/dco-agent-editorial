@@ -1,21 +1,5 @@
 [
   {
-    "date": "Samedi 28 novembre 2026",
-    "timestamp": "2026-11-28T17:26:06.200705",
-    "theme": "Agents et automatisation",
-    "format": "Regard de fond",
-    "sujet": "Agents IA et données personnelles : ce que la doctrine CNIL de juillet 2026 change concrètement pour les PME qui automatisent",
-    "angle": "Regard de fond. La CNIL a publié le 20 juillet 2026 une doctrine spécifique sur les agents IA capables d'agir sur leur environnement. Ce texte crée une rupture discrète mais réelle pour toute PME ou ETI qui a déployé, ou envisage de déployer, un agent connecté à des outils internes (RH, service client, achats). La question n'est plus seulement celle du traitement de données dans un LLM, mais celle des actions déclenchées par l'agent au nom de l'organisation. Qui répond des conséquences d'une action automatisée sur un dossier salarié, une commande fournisseur ou un dossier client ? L'angle traite de la décision de gouvernance que cette doctrine impose : identifier les agents en production qui touchent des données personnelles, désigner un responsable pour chaque enchaînement d'actions, et documenter les points de validation humaine avant que la CNIL ne conduise ses contrôles 2026. Exemple hypothétique d'une ETI de services qui a déployé un agent de qualification de leads connecté à son CRM, sans avoir identifié que chaque action de mise à jour de fiche constitue un traitement de données personnelles soumis à base légale.",
-    "question_metier": "Pour chaque agent IA en production dans votre organisation qui déclenche des actions sur des données personnelles, qui est désigné comme responsable du traitement, et quels points de validation humaine sont documentés avant que la CNIL ne vous demande de le justifier ?",
-    "sources": [
-      "https://www.rgpdkit.fr/blog/agents-ia-regles-cnil-rgpd-2026"
-    ],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "La CNIL a posé sa doctrine sur les agents IA en juillet 2026. Ce n'est plus le LLM qui pose question. C'est l'action déclenchée en son nom. Chaque mise à jour de fiche CRM, chaque décision RH automatisée : un traitement. Avec un responsable à nommer.",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2126729328373137495",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-28-172513-weekend.png?v=172514"
-  },
-  {
     "date": "Dimanche 29 novembre 2026",
     "timestamp": "2026-11-29T17:29:58.945369",
     "theme": "Données et connaissance",
@@ -449,5 +433,18 @@
     "post_x": "Un agent connecté à votre ERP et votre messagerie peut créer un fournisseur, enregistrer une commande et envoyer une confirmation sans qu'un humain valide quoi que ce soit. L'ANSSI vient de nommer ce risque.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2137793027162652992",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-29-060907.png?v=060907"
+  },
+  {
+    "date": "Mercredi 30 décembre 2026",
+    "timestamp": "2026-12-30T06:10:01.389478",
+    "theme": "Agents et automatisation",
+    "sujet": "Reprise d'un dossier quand un agent a réalisé deux actions sur trois : qui détecte l'interruption et comment l'organisation repart sans tout recommencer ni valider à l'aveugle",
+    "angle": "Terrain et missions clients. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Un agent connecté à un ERP et à un outil de gestion documentaire doit enchaîner trois actions pour traiter une entrée fournisseur : créer la fiche, enregistrer le bon de commande, générer la notification d'accueil. L'agent s'interrompt après la deuxième action, sans erreur visible, pour des raisons techniques ou de timeout. Personne dans l'organisation n'a défini qui surveille l'état d'avancement d'un enchaînement partiellement exécuté, ni ce qu'il faut vérifier avant de relancer pour éviter de créer un doublon ou de sauter une étape. La décision concrète à prendre est distincte des angles déjà traités sur les seuils de validation humaine et sur la désignation d'un responsable de coupure. Elle porte ici sur l'observabilité de l'état intermédiaire d'un agent et sur la procédure de reprise partielle : qui est notifié quand un enchaînement s'interrompt, dans quel délai, sur quelle trace, et quelle règle indique si la reprise peut être automatique ou exige une validation humaine avant de continuer. Exemple hypothétique d'une ETI de négoce dont un agent de traitement des commandes fournisseurs s'interrompt après l'enregistrement du bon de commande, laissant la notification de livraison non envoyée pendant trois jours, sans qu'aucune alerte n'ait été déclenchée ni aucun responsable notifié.",
+    "question_metier": "Dans votre organisation, qui est notifié lorsqu'un agent s'interrompt en cours d'enchaînement, sur quelle trace cet état intermédiaire est-il visible, et quelle règle définit si la reprise peut être automatique ou exige une validation humaine avant de continuer ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Un agent s'interrompt après deux actions sur trois. Pas d'erreur visible. Pas d'alerte. Personne ne sait. L'état intermédiaire est la zone aveugle de l'automatisation.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2138155371365593268",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-30-060856.png?v=060856"
   }
 ]
