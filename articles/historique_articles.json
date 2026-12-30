@@ -1,13 +1,5 @@
 [
   {
-    "date": "Mercredi 26 août 2026",
-    "timestamp": "2026-08-26T06:44:55.204618",
-    "theme": "Méthode Cartographier → Éliciter → Codifier",
-    "titre": "Pourquoi l'ordre de notre méthode n'est pas négociable",
-    "dossier": "articles/drafts/2026-08-26-pourquoi-l-ordre-de-notre-methode-n-est-pas-negociable",
-    "pr_site": "https://github.com/Decisions-Co/DecisionsandCo.com/pull/7"
-  },
-  {
     "date": "Vendredi 28 août 2026",
     "timestamp": "2026-08-28T19:04:27.548535",
     "theme": "Terrain et missions clients",
@@ -190,6 +182,21 @@
     "theme": "Données et connaissance",
     "titre": "Votre assistant interne voit tout. Avez-vous décidé qui peut recevoir quoi",
     "dossier": "articles/drafts/2026-12-16-votre-assistant-interne-voit-tout-avez-vous-decide-qui-peut",
+    "pr_site": null
+  },
+  {
+    "date": "Mercredi 30 décembre 2026",
+    "sujet": "Comment mesurer la qualité de la revue humaine assurée par des équipes récemment formées à l'IA, dans une PME ou ETI sans dispositif RH dédié",
+    "angle": "Méthode. Les données de veille indiquent que 73 % des projets IA en PME et ETI sont impulsés directement par le dirigeant, et que les formations restent le principal levier d'accompagnement dans les organisations sans DRH structuré. Or former une équipe à l'IA ne dit rien sur ce que les collaborateurs font réellement avec les sorties de l'outil, une semaine après la session. L'angle traite de la décision de mesure que cela impose au manager de proximité, distincte des sujets déjà traités sur le geste métier hebdomadaire (post du 11 décembre 2026), les règles collectives (post du 6 décembre 2026) et le rôle du manager comme relais de pratique (post du 17 décembre 2026). Il s'agit ici de proposer une méthode concrète pour évaluer, sans indicateur RH formel, si la revue humaine assurée par une équipe récemment formée est effective, c'est-à-dire si les collaborateurs exercent un jugement sur les sorties de l'outil ou si la validation est devenue un geste mécanique. L'article explore trois angles distincts dans la famille Management et formation : (1) l'angle apprentissage au travail, qui pose la question de ce qu'un manager peut observer directement en production pour détecter une validation automatique sans jugement ; (2) l'angle compétences, qui traite de la façon de distinguer, dans un entretien court, un collaborateur qui a intégré une règle de relecture d'un collaborateur qui applique une procédure sans en comprendre le fondement ; (3) l'angle rôle des managers, qui propose une grille de trois critères observables permettant à un manager de PME, sans outil de mesure dédié, de décider si la qualité de la revue humaine est suffisante pour envisager une extension du périmètre confié à l'outil. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Exemple hypothétique d'une ETI de services dont le DG annonce, trois mois après une formation IA, que les équipes utilisent l'outil correctement, sur la base d'un taux d'utilisation élevé et d'aucune remontée de problème, sans qu'aucun manager n'ait jamais observé ni consigné un cas de contestation ou de correction d'une sortie.",
+    "question_metier": "Dans votre organisation, comment un manager de proximité peut-il vérifier, sans indicateur RH formel, que la revue humaine assurée par son équipe sur les sorties IA est un jugement réel et non une validation de forme, et quel niveau de qualité conditionne la décision d'élargir le périmètre confié à l'outil ?",
+    "sources": [
+      "https://lelab.bpifrance.fr/storage/sites/31/2026/01/IA-dans-les-PME-et-ETI-Francaises-Revolution-Tranquille.pdf"
+    ],
+    "statut": "brouillon enregistré",
+    "timestamp": "2026-12-30T06:17:06.735822",
+    "theme": "Management et formation",
+    "titre": "Former ne suffit pas : mesurer la revue humaine en PME",
+    "dossier": "articles/drafts/2026-12-30-former-ne-suffit-pas-mesurer-la-revue-humaine-en-pme",
     "pr_site": null
   }
 ]
