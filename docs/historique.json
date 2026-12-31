@@ -1,21 +1,5 @@
 [
   {
-    "date": "Dimanche 29 novembre 2026",
-    "timestamp": "2026-11-29T17:29:58.945369",
-    "theme": "Données et connaissance",
-    "format": "Regard de fond",
-    "sujet": "Quand les taux d'adoption de l'IA varient de 18 % à 58 % selon l'étude : ce que cette dispersion révèle sur la qualité de la connaissance interne que les PME ont de leurs propres usages",
-    "angle": "Regard de fond. Les études récentes sur l'adoption de l'IA en PME donnent des résultats très écartés : 18 % selon l'INSEE (juillet 2026), 26 % selon France Num, 58 % selon le baromètre Bpifrance Le Lab et Rexecode (mai 2026). Ces écarts s'expliquent par des périmètres et des définitions différents, mais ils posent une question plus profonde pour un dirigeant : si les chercheurs ne s'accordent pas sur ce que constitue un usage IA, comment une PME peut-elle, elle-même, savoir ce qu'elle utilise réellement en production ? L'angle traite d'une difficulté concrète de gouvernance de la connaissance interne : sans inventaire des outils IA effectivement déployés par les équipes métier, un DG ou un DSI ne peut pas mesurer une dépendance, évaluer un risque réglementaire ni construire une baseline de retour sur investissement. Exemple hypothétique d'une ETI de services dont le DSI découvre, en tentant de répondre à un questionnaire d'audit, que quatre usages IA en production ont été installés par des équipes métier sans aucune déclaration centrale.",
-    "question_metier": "Votre organisation est-elle en mesure de lister aujourd'hui, avec précision, tous les outils IA utilisés en production par ses équipes, et qui est responsable de tenir cet inventaire à jour ?",
-    "sources": [
-      "https://lelab.bpifrance.fr/les-entreprises-francaises-et-l-ia-l-aube-d-une-revolution/"
-    ],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "18 %, 26 %, 58 % : trois études, trois taux d'adoption de l'IA en PME. L'écart dit quelque chose d'utile. Si des chercheurs ne s'accordent pas sur ce qu'est un usage IA, votre DSI, lui, peut-il lister ce qui tourne en production ?",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2127092693461520554",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-11-29-172906-weekend.png?v=172906"
-  },
-  {
     "date": "Samedi 5 décembre 2026",
     "timestamp": "2026-12-05T17:50:16.908229",
     "theme": "Gouvernance et sécurité",
@@ -446,5 +430,18 @@
     "post_x": "Un agent s'interrompt après deux actions sur trois. Pas d'erreur visible. Pas d'alerte. Personne ne sait. L'état intermédiaire est la zone aveugle de l'automatisation.",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2138155371365593268",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-30-060856.png?v=060856"
+  },
+  {
+    "date": "Jeudi 31 décembre 2026",
+    "timestamp": "2026-12-31T06:10:01.405660",
+    "theme": "Fournisseurs et résilience",
+    "sujet": "Quelles fonctions d'un service client doivent rester accessibles si le fournisseur IA est indisponible pendant les premiers jours de janvier",
+    "angle": "Terrain et missions clients. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. La reprise d'activité après les fêtes concentre en quelques jours un volume de demandes client supérieur à la normale, précisément au moment où les équipes sont encore incomplètes. Si un fournisseur IA en production est indisponible lors de cette période, les fonctions de service client qui s'appuient sur lui (qualification des demandes entrantes, réponses automatisées aux réclamations courantes, priorisation des tickets) tombent en même temps que la charge est la plus forte. Cet angle est distinct des sujets déjà traités sur la continuité en cas de cyberattaque (post du 10 décembre 2026) et sur la surveillance des changements contractuels (post du 19 décembre 2026). Il porte ici sur une décision de cartographie fonctionnelle préalable : quelles fonctions du service client doivent rester opérationnelles en mode dégradé si le fournisseur IA est indisponible, qui a défini ce mode dégradé, et les équipes qui reprennent le 2 janvier savent-elles comment l'activer sans délai ? Exemple hypothétique d'une ETI de distribution dont l'assistant de traitement des réclamations client est indisponible les 2 et 3 janvier, sans qu'aucune procédure de mode dégradé n'ait été communiquée aux équipes support qui reprennent ce jour-là après dix jours d'absence.",
+    "question_metier": "Pour chaque fonction de votre service client qui s'appuie sur un fournisseur IA en production, qui a défini le mode dégradé applicable en cas d'indisponibilité, et les équipes opérationnelles savent-elles aujourd'hui comment l'activer sans délai lors d'une reprise d'activité à effectif réduit ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Le 2 janvier, votre assistant IA de traitement des réclamations est indisponible. Vos équipes reprennent après dix jours d'absence. Qui leur a expliqué comment travailler sans lui ?",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2138517756823982334",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-31-060856.png?v=060856"
   }
 ]
