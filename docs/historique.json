@@ -1,21 +1,5 @@
 [
   {
-    "date": "Samedi 5 décembre 2026",
-    "timestamp": "2026-12-05T17:50:16.908229",
-    "theme": "Gouvernance et sécurité",
-    "format": "Actualité décryptée",
-    "sujet": "L'ANSSI publie son avis sur les avancées de l'IA et leur impact sur la cryptographie : ce que cela change concrètement pour une PME ou ETI qui confie des données sensibles à un service IA externe",
-    "angle": "Regard de fond avec actualité décryptée. L'ANSSI vient de publier (source datée de 1 day ago) un avis sur les avancées permises par l'IA et leur impact sur la cryptographie. Ce texte traite d'un sujet que peu de dirigeants de PME ont sur leur radar : les modèles d'IA peuvent affaiblir certaines garanties cryptographiques sur lesquelles repose la confidentialité des échanges avec un fournisseur externe. Le point de décision n'est pas technique. Il est organisationnel : lorsqu'une PME ou ETI envoie des données contractuelles, financières ou RH à un service IA externe, sur quelle base a-t-elle évalué que la transmission et le stockage sont suffisamment protégés ? Qui dans l'organisation est en charge de revoir cette évaluation lorsqu'un avis de l'ANSSI signale une évolution du risque ? L'angle traite de la décision de gouvernance que cela impose : désigner un responsable de la veille réglementaire et technique sur les fournisseurs IA, et définir le seuil de criticité des données qui déclenchent une réévaluation. Exemple hypothétique d'une ETI industrielle dont le DSI apprend l'existence de cet avis ANSSI six semaines après sa publication, sans avoir de processus de mise à jour de la liste des fournisseurs concernés.",
-    "question_metier": "Lorsqu'un avis de l'ANSSI ou une recommandation réglementaire signale une évolution du risque lié à un service IA externe, qui dans votre organisation est chargé d'en évaluer l'impact sur vos fournisseurs en production, et dans quel délai ?",
-    "sources": [
-      "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
-    ],
-    "statut": "publié sur X, transmis à Make",
-    "post_x": "L'ANSSI vient de publier un avis sur l'IA et la cryptographie. La vraie question pour une PME : qui, chez vous, est chargé de revoir vos fournisseurs IA quand le niveau de risque change ? Et dans quel délai ?",
-    "tweet_url": "https://twitter.com/DecisionsAndco/status/2129272135160041670",
-    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-05-174915-weekend.png?v=174915"
-  },
-  {
     "date": "Dimanche 6 décembre 2026",
     "timestamp": "2026-12-06T17:43:44.673611",
     "theme": "Management et formation",
@@ -443,5 +427,18 @@
     "post_x": "Le 2 janvier, votre assistant IA de traitement des réclamations est indisponible. Vos équipes reprennent après dix jours d'absence. Qui leur a expliqué comment travailler sans lui ?",
     "tweet_url": "https://twitter.com/DecisionsAndco/status/2138517756823982334",
     "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2026-12-31-060856.png?v=060856"
+  },
+  {
+    "date": "Vendredi 1 janvier 2027",
+    "timestamp": "2027-01-01T06:09:49.989980",
+    "theme": "Usages métier",
+    "sujet": "Gestion des réclamations assistée par IA : quelles demandes un assistant peut-il traiter sans escalade vers un conseiller ?",
+    "angle": "Terrain et missions clients. Sans fait récent documenté sur ce sujet précis, l'angle est posé comme question de fond illustrée par un exemple hypothétique. Dans une PME de services ou de distribution, un assistant de service client traite les réclamations entrantes. Certaines sont simples et répétitives (suivi de livraison, remboursement standard, mise à jour de coordonnées). D'autres exigent un jugement humain (litige commercial, client stratégique mécontent, situation hors barème). Le problème surgit quand cette frontière n'a pas été définie avant le déploiement : l'assistant escalade trop peu (et prend des engagements qu'il n'aurait pas dû prendre) ou trop souvent (et n'allège pas la charge du service). La décision concrète à prendre est distincte des angles déjà traités sur le contrôle qualité et la maintenance : il s'agit ici de cartographier, type de réclamation par type de réclamation, ce que l'assistant peut résoudre seul avec une règle claire, ce qu'il peut instruire sans conclure, et ce qui doit être transmis sans délai à un conseiller. Qui dans l'organisation définit ces catégories, comment elles sont codifiées dans le paramétrage de l'assistant, et comment on détecte qu'une catégorie a été mal classée une fois en production ? Exemple hypothétique d'une ETI de négoce dont l'assistant de service client traite en autonomie des demandes de remboursement jusqu'à 500 euros, sans que le responsable service client n'ait jamais formalisé la règle de seuil ni les situations où le montant seul ne suffit pas à qualifier la décision.",
+    "question_metier": "Dans votre organisation, qui est responsable de définir quelles réclamations client un assistant peut traiter et conclure seul, et comment cette frontière est-elle codifiée et vérifiée une fois l'assistant en production ?",
+    "sources": [],
+    "statut": "publié sur X, transmis à Make",
+    "post_x": "Un assistant de service client qui traite des remboursements sans règle de seuil codifiée ne simplifie pas le travail. Il prend des décisions à la place de quelqu'un qui n'a jamais décidé.",
+    "tweet_url": "https://twitter.com/DecisionsAndco/status/2138880141023678564",
+    "visuel_url": "https://philippelecam-jpg.github.io/dco-agent-editorial/visuels/2027-01-01-060855.png?v=060855"
   }
 ]
