@@ -1,10 +1,11 @@
 {
-  "last_theme_index": 5,
+  "last_theme_index": 0,
   "angles_par_theme": {
     "Travail": [
       "L'organisation du travail face aux reconfigurations technologiques et managériales",
       "Les reconfigurations macroéconomiques et systémiques de la valeur travail dans la répartition des richesses",
-      "L'identité professionnelle et le rapport psychologique de l'individu au travail dans une société post-salariale"
+      "L'identité professionnelle et le rapport psychologique de l'individu au travail dans une société post-salariale",
+      "L'organisation du travail face aux mutations technologiques et managériales"
     ],
     "Technologie": [
       "L'évolution des rapports de pouvoir entre États, entreprises et individus dans la gouvernance des infrastructures technologiques",
@@ -188,6 +189,21 @@
         "id": "formation",
         "image": "assets/rachel/formation.png",
         "family": "formation",
+        "fallback": false
+      }
+    },
+    {
+      "date": "2027-01-01T10:20:09.999234",
+      "theme": "Travail",
+      "angle": "L'organisation du travail face aux mutations technologiques et managériales",
+      "titre": "Réunion sans humains : la délégation a ses limites",
+      "video_id": "_QXG5dxr0LM",
+      "accroche": "Des agents IA négocient déjà entre eux sans humain dans la boucle.",
+      "conclusion": "Elles s'accumulent, quelque part, en silence.",
+      "rachel_look": {
+        "id": "prospective",
+        "image": "assets/rachel/prospective.png",
+        "family": "organisation",
         "fallback": false
       }
     }
